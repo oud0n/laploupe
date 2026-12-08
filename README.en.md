@@ -34,6 +34,14 @@ The app's screens are available in Japanese and English (it follows your device'
 
 ---
 
+> [!WARNING]
+> **Before updating to 1.4.0 (library migration)**
+> The first time you open 1.4.0, it migrates a library from an earlier version to the new format. If your library is in a synced folder such as iCloud Drive, **files that are syncing during the migration may be duplicated.**
+> - Migrate after syncing has finished (no files still downloading or uploading).
+> - If you can, pause syncing until the migration ends (Airplane Mode on iPhone/iPad, or disconnect the network on a computer).
+> - Do not open the library on other devices during the migration.
+> - To be safe, copy the library folder somewhere else before migrating.
+
 ## 🏎️ Overview
 
 **LapLoupe (formerly DS Universal)** is an unofficial lap and track analyzer for the DigSpice IV, a GPS data logger for circuit driving. The official analysis software runs only on Windows; LapLoupe runs on **Mac, Windows, iPhone / iPad and in the browser**. The iPhone / iPad app is free on the [App Store](https://apps.apple.com/jp/app/id6826272937).
