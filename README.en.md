@@ -165,6 +165,12 @@ Report bugs or send requests in [Issues](https://github.com/oud0n/laploupe/issue
 
 ---
 
+## 🎁 Support development
+
+LapLoupe is free software developed by one person. If you would like to support it, you can buy "[LapLoupe 開発支援](https://oud0n.booth.pm/items/9330371)" on BOOTH (it comes with a thank-you card image; it does not unlock any features).
+
+---
+
 ## 📜 License
 
 [PolyForm Noncommercial License 1.0.0](LICENSE) (Copyright 2026 oud0n)

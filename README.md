@@ -165,6 +165,12 @@ codesign --force --deep --sign - "/Applications/LapLoupe.app"
 
 ---
 
+## 🎁 開発を応援する
+
+LapLoupe は個人が開発している無料のソフトです。応援してくださる方は、BOOTH の「[LapLoupe 開発支援](https://oud0n.booth.pm/items/9330371)」をご利用ください（お礼のサンクスカードの画像が付きます。購入してもソフトの機能は増えません）。
+
+---
+
 ## 📜 ライセンス
 
 [PolyForm Noncommercial License 1.0.0](LICENSE)（Copyright 2026 oud0n）
