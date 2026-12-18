@@ -1,204 +1,65 @@
-<p align="center"><img src="build/icon.svg" width="128" height="128" alt="LapLoupe のアイコン"></p>
+# LapLoupe（ラップルーペ）
 
-# LapLoupe（ラップルーペ）— GPSラップタイマー・走行ログ解析
+LapLoupeは、デジスパイスなどのGPSロガーで記録したサーキット走行を解析するアプリです。ベストラップと別の周を重ねて、ブレーキをかけた位置やコーナーを立ち上がる速度の違いを、車載動画と一緒に確認できます。
 
-**日本語** | [English](README.en.md)
+[ブラウザで試す](https://oud0n.github.io/laploupe/) · [ダウンロード](#ダウンロード) · [使い方を見る](https://oud0n.github.io/laploupe/help/)
 
-**デジスパイス（DigSpice IV）を Mac・Windows・iPhone・ブラウザで使える、非公式の走行ログ解析ソフト（ラップ・サーキットの走行解析 / Lap & Track Analyzer）**
+## 画面サンプル
 
-デジスパイスのログの吸い出し・本体の設定、走行ライン・車速・G の解析、GoPro などの車載動画との同期。**パソコンでは、好きなメーター部品を選び、配置・色・大きさを変えて車載動画を書き出せます。**
+| ラップごとの走行ラインと速度を比較 | 車載動画に重ねるメーターを編集 |
+| --- | --- |
+| ![ラップ比較画面](public/help/img/d2/desktop-ja-2.webp) | ![メーターの配置を編集する画面](public/help/img/f1/desktop-ja-1.webp) |
 
-目的別の使い方:
+## 主な機能
 
-- [Macで車載動画にメーターを重ねる](https://oud0n.github.io/laploupe/dashware-mac.html)
-- [MacでAiM・RaceStudioの保存済みログを解析する](https://oud0n.github.io/laploupe/racestudio-mac.html)
-- [Macの走行ログ解析・ラップ比較](https://oud0n.github.io/laploupe/track-analyzer-mac.html)
-- [デジスパイスを Mac で使う方法](https://oud0n.github.io/laploupe/digspice-mac.html)
-- [サーキットのラップタイム・走行ラインを比較する](https://oud0n.github.io/laploupe/help/d2-compare.html)
-- [GoPro などの車載動画と GPS ログを同期する](https://oud0n.github.io/laploupe/help/e2-sync.html)
-- [車載動画に速度・Gメーターを重ねて書き出す（パソコン）](https://oud0n.github.io/laploupe/help/e4-export.html)
+- **ラップ比較** — 最大4周の走行ラインと速度グラフを重ねて、タイム差が広がった区間を探せます。
+- **コーナー解析** — コーナーごとの速度やブレーキングを比較し、前後・左右にかかったGをグラフで確認できます。
+- **車載動画** — 動画と走行ログを同期し、コース上の位置や速度を映像と一緒に追えます。
+- **動画の書き出し** — 速度やGなどのメーターを選び、好みの位置に配置して動画に残せます。
+- **ラップタイマー** — 走行中にベストラップとの差を表示し、周回ごとにタイムを音声で知らせます。
+- **ライブラリ** — 走行ログと動画をまとめて保管し、過去の走行を振り返れます。
+- **ログ変換** — 走行ログをGPX、NMEA、CSV、VBO、KMLなどの形式で書き出せます。
 
-![対応OS](https://img.shields.io/badge/OS-Windows%20x64%20%7C%20macOS%20Apple%20Silicon%20%7C%20iOS-blue)
-[![App Store](https://img.shields.io/badge/App%20Store-LapLoupe-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/jp/app/id6826272937)
-![Windowsの検証状況](https://img.shields.io/badge/Windows-unverified-amber)
-![デバイス](https://img.shields.io/badge/Device-DigSpice%20IV-red)
-![ライセンス](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-orange)
+## 対応機器・形式
 
-> [!WARNING]
-> **Windows（x64）版は実機で未確認です。** macOS（Apple Silicon）版は動作確認済み、iPhone / iPad 版は App Store で配信しています。Windows 版もビルドして配布していますが、実機ではまだ確かめていません。Windows でお使いの方の報告（Issue / PR）をお待ちしています。
-> Linux と Intel Mac（Rosetta 2 を含む）には対応しておらず、配布もしていません。
+PC版では、デジスパイスIVをUSBで接続して走行ログを取り込めます。iPhone・iPadのラップタイマーでは、端末のGPSのほか、デジスパイス、RaceBox、Droggerを利用できます。
 
-> [!NOTE]
-> 2026-10-19 に「DS Universal」から **LapLoupe（ラップルーペ）** に名前を変えました。2026-12 に、リポジトリを `oud0n/ds_universal` からここ（`oud0n/laploupe`）へ、ブラウザ版の URL を <https://oud0n.github.io/laploupe/> へ移しました。
+| ログの種類 | 読み込める形式 |
+| --- | --- |
+| デジスパイス | .bnx4、.bon4、.binx、.bon、.dtb |
+| AiM | .xrk、.xrz、CSV |
+| RaceChrono・MoTeC | CSV |
+| Garminなど | FIT、TCX |
+| iRacing | .ibt |
+| その他 | GPX、NMEA、VBO、緯度・経度を含むCSV |
 
----
+## ダウンロード
 
-> [!WARNING]
-> **1.4.0 に更新するときの注意（ライブラリの移行）**
-> 1.4.0 を最初に開くと、以前の版のライブラリを新しい形式へ移行します。ライブラリを iCloud Drive などの同期されるフォルダに置いている場合、**移行の間に同期が走ると、同期中のファイルが複製されることがあります。**
-> - 同期が終わってから（ダウンロード・アップロード中のファイルがない状態で）移行してください。
-> - できれば、移行が終わるまで同期を止めてください（iPhone・iPad は機内モード、パソコンはネットワークを切る、など）。
-> - 移行の間は、ほかの端末でこのライブラリを開かないでください。
-> - 念のため、移行の前にライブラリのフォルダを別の場所にコピーしておくことをおすすめします。
+| 環境 | 入手先 |
+| --- | --- |
+| iPhone・iPad | [App Store](https://apps.apple.com/jp/app/id6826272937) |
+| Mac（Appleシリコン）・Windows（x64） | [GitHub Releases](https://github.com/oud0n/laploupe/releases/latest) |
+| Android（ベータ版） | [GitHub ReleasesからAPKをダウンロード](https://github.com/oud0n/laploupe/releases) |
+| ブラウザ（Chrome・Edge） | [インストールせずに使う](https://oud0n.github.io/laploupe/) |
 
-## 🏎️ 概要
+ブラウザ版ではログの解析・変換とロガーの設定ができます。車載動画の同期や書き出しにはアプリ版をご利用ください。
 
-**LapLoupe（旧名 DS Universal）** は、サーキット走行用の GPS データロガー「デジスパイスIV」のための、非公式の走行ログ解析ソフトです。公式の解析ソフトは Windows 専用ですが、LapLoupe は **Mac・Windows・iPhone / iPad・ブラウザ** で動きます。iPhone / iPad のアプリは [App Store](https://apps.apple.com/jp/app/id6826272937) で無料で公開しています。
+## 使い方
 
-- デジスパイスを USB でつないで、ログの吸い出しと本体の設定ができます（Mac でも使えます）
-- iPhone のアプリでは、デジスパイスと Bluetooth でつないでラップタイマーとして使えます（iPhone の GPS だけでも測れます）
-- 走行ライン・車速・G・コーナーごとの速度を、ラップや車どうしで重ねて比べられます
-- GoPro などの車載動画を走行ログと自動で合わせ、メーターを重ねた動画を書き出せます
-- 無料で利用できます。ログはお使いの端末の中で処理し、サーバーへ送りません（デスクトップ版が新しい版の有無を GitHub に確かめる通信だけはあります。設定で止められます）
+[使い方ガイド](https://oud0n.github.io/laploupe/help/)では、端末ごとの操作を画面付きで紹介しています。
 
----
+[ラップを比較する](https://oud0n.github.io/laploupe/help/d2-compare.html) · [動画とログを同期する](https://oud0n.github.io/laploupe/help/e2-sync.html) · [メーター付き動画を書き出す](https://oud0n.github.io/laploupe/help/e4-export.html)
 
-## 車載動画に、自分で選んだメーターを重ねる
+## 不具合・要望
 
-**DashWare の代替を探している方へ。** LapLoupe では、GPS の走行ログや CSV の値を使い、車載動画に重ねるメーターを組み立てられます。デジスパイス以外のログも読み込めます。
+[GitHub Issues](https://github.com/oud0n/laploupe/issues)へお寄せください。不具合の報告には、お使いの端末・OS・アプリのバージョンと、問題が起きたときの操作を添えてください。
 
-- **部品を選ぶ**: 速度・G・ラップタイム・タイム差・コース図・数値・値の棒・グラフ・画像（ロゴなど）を組み合わせます。
-- **見た目を変える**: 部品をつかんで移動し、大きさ・値・色・目盛りを調整。自分の配置として保存し、ほかの人と共有できます。
-- **ログの値を使う**: CSV の列と単位を設定し、回転数・アクセルなどを表示。計算式で作った値もメーターに使えます。
-- **用途に合わせて書き出す**: メーター付き MP4、透明背景のメーターだけの WebM・PNG連番ZIP。動画編集ソフトで重ねる使い方もできます。
+## 開発支援
 
-メーターの作成・編集と動画書き出しは、**Mac・Windowsのデスクトップ版、またはパソコンのブラウザ版**で行います。iPhone / iPad では作成済みの配置を選んで再生できます。
+[BOOTHの「LapLoupe 開発支援」](https://oud0n.booth.pm/items/9330371)から開発を応援できます。
 
-![車載動画に重ねるメーターの部品・配置を編集する画面](public/help/img/f1/desktop-ja-1.webp)
+## ライセンス
 
-[メーターの部品・配置をカスタマイズする](https://oud0n.github.io/laploupe/help/f1-layout.html) · [メーター付き動画を書き出す](https://oud0n.github.io/laploupe/help/e4-export.html)
+LapLoupe 2.0以降は、アプリも書き出した動画・画像・解析結果も商用利用できます。アプリ本体の再配布は禁止しています。[利用規約の全文](LICENSE)
 
----
-
-## ✨ 主な機能
-
-| 分野 | できること |
-| :--- | :--- |
-| **ロガー** | デジスパイスIV との USB 通信、ログの吸い出し（`.bnx4`）、サンプリングレート（5 / 10 / 20 Hz）・記録開始速度の変更、本体のメモリの消去 |
-| **走行の解析** | 最大 4 台（4 ラップ）の車速グラフの比較、コース図と走行ライン（国土地理院の航空写真を背景に）、G・フリクションサークル、コーナー解析、ブレーキング診断、走行ラインのずれのヒートマップ、X/Y グラフ |
-| **走行の管理**（デスクトップ版） | 保管場所の走行を日付ごとに一覧、ログを走行・サーキットごとに分けて取り込み、ラップタイムの記録、コーナーの名前（`corners.json`） |
-| **コースデータ** | 国内 101 コース・海外 26 サーキットを内蔵、知らないコースは計測線とセクター線を自動で配置、コース編集、公式ソフトのコースフォルダの読み込み |
-| **車載動画** | GoPro / DJI / 一般の MP4 と走行ログの自動同期、GoPro のチャプター分割ファイルの連続再生、最大 4 台のマルチカメラ、周どうしの走行比較、メーター付きの動画・透明なメーターだけの動画の書き出し |
-| **読み込める形式** | デジスパイス（.bnx4 / .bon4）、Racelogic VBO、RaceChrono CSV、GPX、NMEA、MoTeC CSV、AiM（CSV・.xrk / .xrz）、Garmin などの FIT・TCX、RaceBox、iRacing（.ibt）、GoPro の動画の GPS |
-| **ログ変換** | NMEA・GPX・VBO・CSV・KML・DTB・MoTeC CSV・地図 HTML・.bon4 などに書き出し。ラップや時間で切り出し、時差の調整 |
-
-機能の詳しい説明は **[機能の一覧](docs/features.md)** にあります。
-
----
-
-## 📸 画面サンプル
-
-**グラフ解析**: 車速グラフ、コース図（国土地理院の航空写真を背景に表示。車を追いかけて拡大し、セクターから一斉にスタートもできる）、フリクションサークル
-
-![グラフ解析画面](docs/images/analysis.png)
-
-**コーナー解析とラップ比較**: 2 つのラップの車速・タイム差・走行ラインのずれ、コーナーごとの進入・ボトム・脱出速度
-
-![コーナー解析画面](docs/images/corner_analysis.png)
-
-**ログ変換**: 読み込んだログの一部（ラップ・時間）を切り出して、NMEA / GPX / CSV / 地図 HTML などに書き出し
-
-![ログ変換画面](docs/images/convert.png)
-
-**ロガー設定**: ロガーを USB でつないで、サンプリングレートとログ記録開始速度の変更、ログの吸い出し
-
-![ロガー設定画面](docs/images/logger.png)
-
----
-
-## 🌐 ブラウザ版（インストール不要）
-
-- 解析画面: <https://oud0n.github.io/laploupe/>
-- ログ変換ページ: <https://oud0n.github.io/laploupe/#convert>
-- 見本の走行ログ: [sodegaura_20260815.nmea](https://oud0n.github.io/laploupe/demo/sodegaura_20260815.nmea)（袖ヶ浦フォレストレースウェイ・ロードスター（ND）で 12 周、位置と速度だけ。手元にログが無いときに、落として「ファイルを選ぶ」から開くと試せます）
-
-ロガーとの USB 通信は **パソコンの Chrome / Edge だけ** で動きます（Web Serial API を使うため）。Safari・Firefox・スマートフォンでは、ログの読み込み・解析・変換が使えます。
-ログは端末の中で処理し、サーバーへ送りません（地図の表示などで外部と通信するものは [機能の一覧](docs/features.md#-ブラウザ版で外部と通信するもの) に書いています）。
-
----
-
-## 📥 ダウンロード & インストール
-
-**iPhone / iPad**: [App Store の LapLoupe](https://apps.apple.com/jp/app/id6826272937) から入れてください（無料）。
-
-**Mac・Windows**: [GitHub Releases](https://oud0n.github.io/apps/laploupe/#downloads) から、お使いの OS の最新版をダウンロードしてください。
-
-| OS | ファイル | 動作状況 |
-| :--- | :--- | :--- |
-| **Windows**（x64） | `.exe`（インストーラー） / `.zip`（ポータブル版） | 配布中（実機での確認はまだ） |
-| **macOS**（Apple Silicon `arm64`） | `.dmg`（インストーラー） / `.zip` | **動作確認済み** |
-
-### 🍎 macOS で「壊れているため開けません」と出るとき
-
-v1.0.2 以降の Mac 版は、Apple の公証を受けた署名付きのアプリなので、ふつうにダブルクリックで開けます。それより前の版で、このメッセージが出たときだけ、次の手順で開いてください（ファイルが壊れているわけではありません）。
-
-1. DMG の中の `LapLoupe.app` を「アプリケーション」フォルダにコピーします。
-2. ターミナル.app で、次のコマンドを実行します（ダウンロードしたときに付く印を外します）。
-
-```bash
-xattr -cr "/Applications/LapLoupe.app"
-```
-
-それでも開かないときは、次のコマンドを実行してから、Control キーを押しながらクリックして「開く」を選んでください。
-
-```bash
-codesign --force --deep --sign - "/Applications/LapLoupe.app"
-```
-
-- **Apple Silicon（M1 以降）の Mac 専用** です。Intel Mac では動きません。
-- コマンドの意味と、うまくいかないときの詳しい手順は **[インストールの手順](docs/install.md)** にあります。
-
----
-
-## 📚 ドキュメント
-
-
-| 資料 | 内容 |
-| :--- | :--- |
-| [機能の一覧](docs/features.md) | 各機能の詳しい説明、コースデータ（計測線）の出どころ、実装していない機能 |
-| [インストールの手順](docs/install.md) | 動作要件、macOS で開けないときの詳しい手順 |
-| [リリースノート](docs/release-notes.md) | 安定版・試験版の変更点 |
-| [コースデータ](courses/README.md) | 内蔵コースのファイルと、その作り方 |
-| [Zenn の記事](https://zenn.dev/oud0n/articles/ace1347602c574) | このアプリを作った経緯と、デジスパイスの USB 通信の仕組み |
-
-不具合の報告や要望は [Issue](https://github.com/oud0n/laploupe/issues) へ。計測線の位置が違うときは [コースデータの Issue](https://github.com/oud0n/laploupe/issues/new?template=course.yml) でお知らせください。
-
----
-
-## ⚖️ 商標および免責事項（Disclaimer）
-
-- **商標について**: 「デジスパイス」および「DigSpice」は、デジスパイス株式会社の商標または登録商標です。その他の製品名、社名等は各社の商標または登録商標です。
-- **非公式互換ソフトウェア**: 本ソフトウェア（LapLoupe）は有志によって開発されている非公式（サードパーティ）の互換ツールであり、デジスパイス株式会社とは一切の関係、提携、公認はありません。
-- **免責**: 本ソフトウェアの使用、または使用不能によって生じたいかなる損害・機器の不具合についても、開発者は一切の責任を負いません。各自の責任においてご利用ください。
-
----
-
-## 🎁 開発を応援する
-
-LapLoupe は個人が開発している無料のソフトです。応援してくださる方は、BOOTH の「[LapLoupe 開発支援](https://oud0n.booth.pm/items/9330371)」をご利用ください（お礼のサンクスカードの画像が付きます。購入してもソフトの機能は増えません）。
-
----
-
-## 📜 ライセンス
-
-[PolyForm Noncommercial License 1.0.0](LICENSE)（Copyright 2026 oud0n）
-
-- **非商用であれば自由に使えます**: 個人的な目的（趣味・学習・研究など、商用につながらないもの）での利用と、非営利団体・教育機関・公的な研究機関・政府機関での利用は、改変・再配布を含めて自由です。再配布するときは、`LICENSE`（またはライセンスの URL）と `Required Notice:` の行を一緒に渡してください。
-- **商用利用には事前の許諾が必要です**: 業務での利用、有償の製品・サービスへの組み込み、販売などを考えている方は、[caliber.trivia66@icloud.com](mailto:caliber.trivia66@icloud.com) までご連絡ください。
-- **よくある使い方の目安** (迷ったらお気軽にご連絡ください):
-
-  | 使い方 | 連絡 |
-  |---|---|
-  | 個人の YouTube・SNS・ブログ・みんカラに、LapLoupe で作った画面や動画を載せる (**収益化していても**) | 不要 |
-  | 走行会・サークルの仲間に、自分の走行のデータや動画を見せる・無償で渡す | 不要 |
-  | 個人でコーチや講習を受けるときに、自分の走行を見せる | 不要 |
-  | ショップ・チューナーが業務で使う (お客様の車の解析、店の宣伝の動画など) | 要相談 |
-  | スクール・コーチが有償の講習で使う、走行会の主催者が参加者に有償で提供する | 要相談 |
-  | 動画やデータの解析を、仕事として請け負う | 要相談 |
-  | 本ソフトウェアを販売する・有償の製品やサービスに組み込む | 要相談 |
-
-  動画の説明欄などに「LapLoupe を使用」と書いていただけると励みになります (任意です)。
-- **改変版を公開・配布するときのお願い**: 出どころが分かるよう、次を守ってください。
-  - 本ソフトウェア（[oud0n/laploupe](https://github.com/oud0n/laploupe)）をもとにしていることと、改変したことを、README など利用者の目に入る場所に書く
-  - 改変版には別の名前を付け、本家の公式版・公認版と誤解されるような名前や表示を使わない
-- v0.7.1 までは MIT License として公開していました。すでに入手した v0.7.1 までの版の扱いは変わりません。
+LapLoupeは各GPSロガーメーカーとは関係のない非公式アプリです。

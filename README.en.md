@@ -1,204 +1,65 @@
-<p align="center"><img src="build/icon.svg" width="128" height="128" alt="LapLoupe icon"></p>
+# LapLoupe
 
-# LapLoupe — GPS Lap Timer & Track Log Analyzer
+LapLoupe is an app for analyzing track driving recorded with GPS loggers such as DigSpice. Overlay a best lap with another lap to compare braking points and corner-exit speeds alongside onboard video.
 
-[日本語](README.md) | **English**
+[Try it in your browser](https://oud0n.github.io/laploupe/) · [Download](#download) · [User guide](https://oud0n.github.io/laploupe/help/) · [日本語](README.md)
 
-**An unofficial lap and track analyzer for the DigSpice GPS logger that runs on Mac, Windows, iPhone / iPad and in the browser**
+## Screenshots
 
-Log download and logger settings for DigSpice IV, racing line / speed / G analysis, and onboard video (GoPro etc.) sync. **On a computer, choose your gauge components, customise their layout, colours and sizes, and export the video.**
+| Compare driving lines and speed by lap | Edit the gauges overlaid on onboard video |
+| --- | --- |
+| ![Lap comparison](public/help/img/d2/desktop-ja-2.webp) | ![Gauge layout editor](public/help/img/f1/desktop-ja-1.webp) |
 
-Guides by task:
+## Main features
 
-- [DashWare alternative for Mac video overlays](https://oud0n.github.io/laploupe/dashware-mac.en.html)
-- [Analyse saved AiM and RaceStudio logs on Mac](https://oud0n.github.io/laploupe/racestudio-mac.en.html)
-- [Track analyzer for Mac: GPS lap analysis](https://oud0n.github.io/laploupe/track-analyzer-mac.en.html)
-- [Use DigSpice on a Mac](https://oud0n.github.io/laploupe/digspice-mac.html) (Japanese)
-- [Compare lap times and racing lines](https://oud0n.github.io/laploupe/help/d2-compare.html?lang=en)
-- [Sync GoPro and other onboard video with GPS logs](https://oud0n.github.io/laploupe/help/e2-sync.html?lang=en)
-- [Export onboard video with speed and G-force overlays (computer)](https://oud0n.github.io/laploupe/help/e4-export.html?lang=en)
+- **Lap comparison** — Overlay up to four laps' driving lines and speed graphs to identify where the time gap grows.
+- **Corner analysis** — Compare speed and braking through each corner, and see longitudinal and lateral G in graphs.
+- **Onboard video** — Synchronize video with a driving log and follow track position and speed alongside the footage.
+- **Video export** — Choose gauges such as speed and G, arrange them as you like, and save them in your video.
+- **Lap timer** — See the gap to your best lap while driving and hear the time announced each lap.
+- **Library** — Store driving logs and videos together and revisit past runs.
+- **Log conversion** — Export driving logs in formats including GPX, NMEA, CSV, VBO and KML.
 
-![Supported OS](https://img.shields.io/badge/OS-Windows%20x64%20%7C%20macOS%20Apple%20Silicon%20%7C%20iOS-blue)
-![Windows verification](https://img.shields.io/badge/Windows-unverified-amber)
-![Device](https://img.shields.io/badge/Device-DigSpice%20IV-red)
-![License](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-orange)
+## Supported devices and formats
 
-> [!WARNING]
-> **The Windows (x64) build has not been tested on real hardware.** The macOS (Apple Silicon) build is tested, and the iPhone / iPad app is available on the App Store. Windows builds are also published. Reports from Windows users (issues / pull requests) are very welcome.
-> Linux and Intel Macs (including Rosetta 2) are not supported, and no builds are provided for them.
+The desktop app can import driving logs from DigSpice IV over USB. The iPhone and iPad lap timer supports the device's GPS, DigSpice, RaceBox and Drogger.
 
-> [!NOTE]
-> On 2026-10-19 the app was renamed from "DS Universal" to **LapLoupe**. In December 2026 the repository moved from `oud0n/ds_universal` to this one (`oud0n/laploupe`), and the browser version moved to <https://oud0n.github.io/laploupe/>.
+| Log type | Supported input formats |
+| --- | --- |
+| DigSpice | .bnx4, .bon4, .binx, .bon, .dtb |
+| AiM | .xrk, .xrz, CSV |
+| RaceChrono / MoTeC | CSV |
+| Garmin and others | FIT, TCX |
+| iRacing | .ibt |
+| Other | GPX, NMEA, VBO, CSV with latitude and longitude |
 
-The app's screens are available in Japanese and English (it follows your device's language; switch with the globe icon).
+## Download
 
----
+| Platform | Download |
+| --- | --- |
+| iPhone and iPad | [App Store](https://apps.apple.com/jp/app/id6826272937) |
+| Mac (Apple silicon) and Windows (x64) | [GitHub Releases](https://github.com/oud0n/laploupe/releases/latest) |
+| Android (beta) | [Download the APK from GitHub Releases](https://github.com/oud0n/laploupe/releases) |
+| Browser (Chrome, Edge) | [Run without installation](https://oud0n.github.io/laploupe/) |
 
-> [!WARNING]
-> **Before updating to 1.4.0 (library migration)**
-> The first time you open 1.4.0, it migrates a library from an earlier version to the new format. If your library is in a synced folder such as iCloud Drive, **files that are syncing during the migration may be duplicated.**
-> - Migrate after syncing has finished (no files still downloading or uploading).
-> - If you can, pause syncing until the migration ends (Airplane Mode on iPhone/iPad, or disconnect the network on a computer).
-> - Do not open the library on other devices during the migration.
-> - To be safe, copy the library folder somewhere else before migrating.
+The browser version supports log analysis, conversion, and logger configuration. Use an app version for onboard-video synchronization and export.
 
-## 🏎️ Overview
+## User guide
 
-**LapLoupe (formerly DS Universal)** is an unofficial lap and track analyzer for the DigSpice IV, a GPS data logger for circuit driving. The official analysis software runs only on Windows; LapLoupe runs on **Mac, Windows, iPhone / iPad and in the browser**. The iPhone / iPad app is free on the [App Store](https://apps.apple.com/jp/app/id6826272937).
+The [user guide](https://oud0n.github.io/laploupe/help/) describes how to use LapLoupe on each device, with screenshots.
 
-- Connect the DigSpice over USB to download logs and change the logger's settings (works on a Mac too)
-- On the iPhone app, connect the DigSpice over Bluetooth and use it as a lap timer (the iPhone's own GPS works too)
-- Overlay and compare the driving line, speed, G and corner speeds between laps and cars
-- Sync onboard video from a GoPro and other cameras with the log automatically, and export video with gauges
-- Free to use. Logs are processed on your device and never sent to a server (the desktop app only asks GitHub whether a new version exists; you can turn this off in Settings)
+[Compare laps](https://oud0n.github.io/laploupe/help/d2-compare.html) · [Synchronize video and logs](https://oud0n.github.io/laploupe/help/e2-sync.html) · [Export video with gauges](https://oud0n.github.io/laploupe/help/e4-export.html)
 
----
+## Bugs and suggestions
 
-## Build your own telemetry overlays for onboard video
+Please use [GitHub Issues](https://github.com/oud0n/laploupe/issues). When reporting an issue, include your device, OS, app version, and the steps that led to it.
 
-**Looking for a DashWare alternative?** LapLoupe lets you build video overlays from GPS track logs and CSV data, including logs from devices other than DigSpice.
+## Support development
 
-- **Choose components**: combine speed, G-force, lap time, time delta, course maps, numbers, bars, graphs and images such as logos.
-- **Customise the look**: drag and resize components, select their data, colours and scales, then save and share your layout.
-- **Use your own data**: map CSV columns and units to RPM, throttle and other values. Gauges can also use values calculated with formulas.
-- **Choose your export**: MP4 with gauges burned in, or gauges only on a transparent background as WebM or a ZIP of PNG frames for your video editor.
+You can support development through [LapLoupe Development Support on BOOTH](https://oud0n.booth.pm/items/9330371).
 
-Create and edit layouts and export video in the **Mac / Windows desktop app or a browser on a computer**. On iPhone / iPad, select a saved layout for playback.
+## License
 
-![Editing the components and layout of an onboard video overlay](public/help/img/f1/desktop-en-1.webp)
+LapLoupe 2.0 and later, as well as exported videos, images, and analysis results, may be used commercially. Redistribution of the app itself is prohibited. [Full Terms of Use (Japanese)](LICENSE)
 
-[Customise gauge components and layouts](https://oud0n.github.io/laploupe/help/f1-layout.html?lang=en) · [Export video with telemetry overlays](https://oud0n.github.io/laploupe/help/e4-export.html?lang=en)
-
----
-
-## ✨ Features
-
-| Area | What it does |
-| :--- | :--- |
-| **Logger** | USB connection to the DigSpice IV, log download (`.bnx4`), sampling rate (5 / 10 / 20 Hz) and logging start speed settings, erasing the logger's memory |
-| **Analysis** | speed graph comparison of up to 4 cars (4 laps), track map and driving line (with GSI aerial photos as the background), G and friction circle, corner analysis, braking analysis, line difference heat map, X/Y graph |
-| **Run library** (desktop app) | list of the runs in your storage folder by date, importing logs split by run and circuit, lap time records, corner names (`corners.json`) |
-| **Course data** | 101 courses in Japan and 26 circuits abroad built in, automatic timing and sector lines for unknown courses, course editor, loading the official software's course folder |
-| **Onboard video** | automatic sync of GoPro / DJI / generic MP4 with the log, seamless playback of GoPro chapter files, multi-camera view of up to 4 cameras, lap-to-lap comparison, export of video with gauges or of transparent gauge-only video |
-| **Import formats** | DigSpice (.bnx4 / .bon4), Racelogic VBO, RaceChrono CSV, GPX, NMEA, MoTeC CSV, AiM (CSV, .xrk / .xrz), Garmin FIT / TCX, RaceBox, iRacing (.ibt), GPS from GoPro videos |
-| **Log conversion** | export to NMEA, GPX, VBO, CSV, KML, DTB, MoTeC CSV, map HTML, .bon4 and more; cut out laps or time ranges, adjust the time zone |
-
-See **[Features](docs/features.en.md)** for the details.
-
----
-
-## 📸 Screenshots
-
-**Graph analysis**: speed graph, track map (with GSI aerial photos as the background; it can follow the car close up and start all cars from a sector), friction circle
-
-![Graph analysis](docs/images/analysis.png)
-
-**Corner analysis and lap comparison**: speed, time delta and line difference between two laps; entry, minimum and exit speed for each corner
-
-![Corner analysis](docs/images/corner_analysis.png)
-
-**Log conversion**: cut out part of a log (a lap or a time range) and export it to NMEA / GPX / CSV / map HTML and more
-
-![Log conversion](docs/images/convert.png)
-
-**Logger settings**: connect the logger over USB to change the sampling rate and the logging start speed, and to download logs
-
-![Logger settings](docs/images/logger.png)
-
----
-
-## 🌐 Browser version (no installation)
-
-- Analysis: <https://oud0n.github.io/laploupe/>
-- Log conversion: <https://oud0n.github.io/laploupe/#convert>
-- Sample log: [sodegaura_20260815.nmea](https://oud0n.github.io/laploupe/demo/sodegaura_20260815.nmea) (12 laps of Sodegaura Forest Raceway in a Mazda MX-5 (ND), position and speed only. No log of your own? Download it and open it with "Choose files" to try the app)
-
-USB communication with the logger **only works in Chrome / Edge on a PC** (it uses the Web Serial API). In Safari, Firefox or on smartphones you can load, analyse and convert logs.
-Logs are processed on your device and never sent to a server (what the app does connect to, such as map tiles, is listed in [Features](docs/features.en.md#-what-the-browser-version-connects-to)).
-
----
-
-## 📥 Download and installation
-
-**iPhone / iPad**: get [LapLoupe on the App Store](https://apps.apple.com/jp/app/id6826272937) (free).
-
-**Mac / Windows**: download the latest version for your OS from [GitHub Releases](https://oud0n.github.io/apps/laploupe/#downloads).
-
-| OS | Files | Status |
-| :--- | :--- | :--- |
-| **Windows** (x64) | `.exe` (installer) / `.zip` (portable) | Published (not yet tested on real machines) |
-| **macOS** (Apple Silicon `arm64`) | `.dmg` (installer) / `.zip` | **Tested** |
-
-### 🍎 macOS: if you see "is damaged and can't be opened"
-
-From v1.0.2 the Mac version is signed and notarized by Apple, so it opens normally. Only if an older version shows this message, open it as follows (the file is not actually damaged).
-
-1. Copy `LapLoupe.app` from the DMG to your Applications folder.
-2. Run this command in Terminal.app (it removes the mark added when the file was downloaded):
-
-```bash
-xattr -cr "/Applications/LapLoupe.app"
-```
-
-If it still won't open, run this command, then Control-click the app and choose "Open":
-
-```bash
-codesign --force --deep --sign - "/Applications/LapLoupe.app"
-```
-
-- **Macs with Apple Silicon (M1 or later) only.** It does not run on Intel Macs.
-- What the commands do, and more steps if it still fails, are in **[Installation](docs/install.en.md)**.
-
----
-
-## 📚 Documentation
-
-| Document | Contents |
-| :--- | :--- |
-| [Features](docs/features.en.md) | details of each feature, where the course data (timing lines) comes from, features not implemented |
-| [Installation](docs/install.en.md) | requirements, detailed steps when the app won't open on macOS |
-| [Release notes](docs/release-notes.en.md) | changes in each version (latest: v1.1.0) |
-| [Course data](courses/README.md) | the built-in course files and how they were made (Japanese) |
-| [Zenn article (Japanese)](https://zenn.dev/oud0n/articles/ace1347602c574) | why this app was made, and how the DigSpice's USB communication works |
-
-Report bugs or send requests in [Issues](https://github.com/oud0n/laploupe/issues). If a timing line is in the wrong place, please open a [course data issue](https://github.com/oud0n/laploupe/issues/new?template=course.yml).
-
----
-
-## ⚖️ Trademarks and disclaimer
-
-- **Trademarks**: "デジスパイス" and "DigSpice" are trademarks or registered trademarks of DigSpice Co., Ltd. Other product and company names are trademarks or registered trademarks of their respective owners.
-- **Unofficial compatible software**: this software (LapLoupe) is an unofficial, third-party compatible tool developed by an individual. It has no relationship, partnership or endorsement of any kind with DigSpice Co., Ltd.
-- **Disclaimer**: the developer accepts no responsibility for any damage or device malfunction caused by using, or being unable to use, this software. Use it at your own risk.
-
----
-
-## 🎁 Support development
-
-LapLoupe is free software developed by one person. If you would like to support it, you can buy "[LapLoupe 開発支援](https://oud0n.booth.pm/items/9330371)" on BOOTH (it comes with a thank-you card image; it does not unlock any features).
-
----
-
-## 📜 License
-
-[PolyForm Noncommercial License 1.0.0](LICENSE) (Copyright 2026 oud0n)
-
-- **Free for non-commercial use**: personal use (hobby, study, research and other uses not leading to commercial gain) and use by non-profit organisations, educational institutions, public research organisations and government bodies is free, including modification and redistribution. When you redistribute, pass on `LICENSE` (or the license URL) and the `Required Notice:` line with it.
-- **Commercial use requires prior permission**: if you want to use it at work, include it in a paid product or service, or sell it, please contact [caliber.trivia66@icloud.com](mailto:caliber.trivia66@icloud.com).
-- **Common cases** (when in doubt, just ask):
-
-  | Use | Contact needed |
-  |---|---|
-  | Posting screens or videos made with LapLoupe on your personal YouTube, social media or blog (**even if monetized**) | No |
-  | Showing or giving your own data or videos to friends at track days or in your club, free of charge | No |
-  | Showing your own laps to a coach when you take lessons | No |
-  | A shop or tuner using it for business (analysing customers' cars, promotional videos) | Yes |
-  | A school or coach using it in paid lessons, or an event organiser providing it to participants for a fee | Yes |
-  | Doing video or data analysis for others as paid work | Yes |
-  | Selling this software or including it in a paid product or service | Yes |
-
-  A mention such as "Made with LapLoupe" in the video description is appreciated (optional).
-- **If you publish or distribute a modified version**, please make its origin clear:
-  - State, somewhere users will see it such as the README, that it is based on this software ([oud0n/laploupe](https://github.com/oud0n/laploupe)) and that you modified it.
-  - Give the modified version a different name, and do not use names or wording that could be mistaken for the official or an endorsed version.
-- Versions up to v0.7.1 were published under the MIT License. Copies of v0.7.1 and earlier that you already have are not affected.
+LapLoupe is an unofficial app and is not affiliated with any GPS logger manufacturer.
