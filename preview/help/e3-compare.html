@@ -22,31 +22,32 @@
   <h1><span class="l-ja">動画で比べる</span><span class="l-en">Comparing with video</span></h1>
   <p class="lead"><span class="l-ja">Car 1 と Car 2 の周の動画を、同じ地点を走っているときの場面で並べます。ブレーキの位置やラインの違いが一目で分かります。</span><span class="l-en">Show the videos of the Car 1 and Car 2 laps side by side at the same point on track, so braking points and lines are easy to compare.</span></p>
 
-  <figure class="video"><video data-src="video/V4_video_compare.mp4" controls playsinline muted preload="metadata"></video></figure>
+  <div class="note dev d-browser"><span class="l-ja">この画面は、ブラウザ版にはありません (保管場所を使えないため)。デスクトップ版か、iPhone・Android のアプリで使えます。</span><span class="l-en">This screen is not in the browser version (it cannot use a storage folder). Use the desktop app or the iPhone / Android app.</span></div>
 
-  <ol class="steps ">
+  <ol class="steps dev d-iphone d-android d-desktop">
     <li class="">
-      <span class="l-ja">Car 2 を足してから (→ D2)、動画の画面の <span class="ui">比べる</span> を押します。Car 2 の枠の数字は、Car 1 とのタイム差です。</span><span class="l-en">After adding Car 2 (→ D2), press <span class="ui">Compare</span> on the video screen. The number on Car 2's tile is its time gap to Car 1.</span>
-      <figure class="phone dev d-iphone d-android"><img class="l-ja" src="img/e3/phone-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/e3/phone-en-1.webp" alt="" loading="lazy"></figure>
-      <figure class="dev d-desktop d-browser"><img class="l-ja" src="img/e3/desktop-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/e3/desktop-en-1.webp" alt="" loading="lazy"></figure>
+      <span class="l-ja">Car 2 を足してから (→ D2)、動画の画面の上の歯車を押し、<span class="ui">比べる</span> を押します。枠の札に、Car の色と周が出ます。</span><span class="l-en">After adding Car 2 (→ D2), tap the gear at the top of the video screen, then <span class="ui">Compare</span>. Each tile's label shows the car colour and lap.</span>
+      <figure class="phone dev d-iphone"><img class="l-ja" src="img/e3/phone-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/e3/phone-en-1.webp" alt="" loading="lazy"></figure>
+      <figure class="phone dev d-android"><img class="l-ja" src="img/e3/android-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/e3/android-en-1.webp" alt="" loading="lazy"></figure>
+      <figure class="dev d-desktop"><img class="l-ja" src="img/e3/desktop-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/e3/desktop-en-1.webp" alt="" loading="lazy"></figure>
     </li>
     <li class="">
-      <span class="l-ja"><span class="ui">地点</span> は同じ地点の場面を並べます (Car 2 の動画は速さを変えて回します)。<span class="ui">時間</span> は周の始めから同じ経過時間の場面を並べます。</span><span class="l-en"><span class="ui">Place</span> lines up the same point on track (Car 2's video speeds up or slows down); <span class="ui">Time</span> lines up the same time since the lap started.</span>
-      
+      <span class="l-ja">同じ地点の場面を並べるか、周の始めから同じ経過時間の場面を並べるかは、解析のグラフの <span class="ui">距離</span> / <span class="ui">時間</span> に従います。</span><span class="l-en">Whether the tiles line up by place on track or by time since the lap started follows the <span class="ui">Dist</span> / <span class="ui">Time</span> setting of the analysis graph.</span>
     </li>
     <li class="">
-      <span class="l-ja">Car 1・Car 2 の選びで、枠に出す動画を替えられます。3 台・4 台のときは 2×2 に並びます。</span><span class="l-en">Use the Car 1 / Car 2 selectors to change each tile's video. With three or four cars they are shown 2×2.</span>
-      
+      <span class="l-ja">歯車の窓の <span class="ui">Car 1</span>・<span class="ui">Car 2</span> の選びで、枠に出す動画を替えられます (その周が映っていない動画には「(この周は映っていない)」と出ます)。</span><span class="l-en">Use the <span class="ui">Car 1</span> / <span class="ui">Car 2</span> selectors in the gear window to change each tile's video (videos that do not cover that lap say so).</span>
     </li>
     <li class="dev d-iphone d-android">
-      <span class="l-ja">縦のスマートフォンでは上下に並びます。横にしたときや、折りたたみの iPhone を開いたときは左右に並びます (→ H1)。</span><span class="l-en">On a phone in portrait they stack vertically; turn it sideways or unfold an iPhone Duo for side by side (→ H1).</span>
-      
+      <span class="l-ja">縦のスマートフォンでは上下に並びます。横にすると 2 台は左右に並び、3 台以上は払って替えます。幅の広い画面 (iPad・タブレットなど) では、3 台以上は 2×2 に並びます。</span><span class="l-en">On a phone in portrait they stack vertically. Turned sideways, two cars go side by side and with three or more you swipe between them. On wider screens (iPad, tablets and the like), three or more are shown 2×2.</span>
+    </li>
+    <li class="dev d-desktop">
+      <span class="l-ja">3 台・4 台のときは 2×2 に並びます。</span><span class="l-en">With three or four cars they are shown 2×2.</span>
     </li>
   </ol>
 
   <div class="pager">
-    <a href="e2-sync.html" data-keep>← <span class="l-ja">GoPro・車載動画と GPS ログを同期する</span><span class="l-en">Sync onboard video with GPS logs</span></a>
-    <a href="e4-export.html" data-keep><span class="l-ja">車載動画に速度・Gメーターを重ねて書き出す</span><span class="l-en">Export onboard video with speed and G-force overlays</span> →</a>
+    <a class="dev d-iphone d-android d-desktop d-browser" href="e2-sync.html" data-keep>← <span class="l-ja">動画とログを合わせる</span><span class="l-en">Syncing video and log</span></a>
+    <a class="dev d-iphone d-android d-desktop d-browser" href="e4-export.html" data-keep><span class="l-ja">動画を書き出す</span><span class="l-en">Exporting video</span> →</a>
   </div>
 </main>
 </body>

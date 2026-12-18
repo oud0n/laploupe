@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ja" data-lang="ja" data-device="iphone">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-ja="機器を登録する — LapLoupe の使い方" data-en="Registering devices — LapLoupe guide">機器を登録する — LapLoupe の使い方</title>
+<meta name="description" content="デジスパイスや RaceBox などの GPS ロガー、心拍計・OBD のセンサー、GoPro を、アプリから Bluetooth でつなぎます。1 度登録すれば、次からはラップタイマーを開くと自動でつながります。">
+<link rel="canonical" href="https://oud0n.github.io/laploupe/help/a3-devices.html">
+<link rel="stylesheet" href="help.css">
+<script src="help.js" defer></script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="home" href="index.html" data-keep><span class="l-ja">LapLoupe の使い方</span><span class="l-en">LapLoupe guide</span></a>
+    <div class="switch" role="group" aria-label="device">
+      <button data-set-device="iphone">iPhone</button><button data-set-device="android">Android</button><button data-set-device="desktop"><span class="l-ja">デスクトップ</span><span class="l-en">Desktop</span></button><button data-set-device="browser"><span class="l-ja">ブラウザ</span><span class="l-en">Browser</span></button>
+    </div>
+    <div class="switch" role="group" aria-label="language"><button data-set-lang="ja">日本語</button><button data-set-lang="en">English</button></div>
+  </header>
+
+  <h1><span class="l-ja">機器を登録する</span><span class="l-en">Registering devices</span></h1>
+  <p class="lead"><span class="l-ja">デジスパイスや RaceBox などの GPS ロガー、心拍計・OBD のセンサー、GoPro を、アプリから Bluetooth でつなぎます。1 度登録すれば、次からはラップタイマーを開くと自動でつながります。</span><span class="l-en">Connect GPS loggers (DigSpice, RaceBox), sensors (heart rate, OBD) and GoPro cameras over Bluetooth from the app. Once registered, they connect automatically when you open the lap timer.</span></p>
+
+  <ol class="steps dev d-iphone d-android">
+    <li class="">
+      <span class="dev d-iphone"><span class="l-ja">Apps → <span class="ui">Devices</span> を開きます。デジスパイスは、本体のスライドスイッチを <b>BLE</b> にして <span class="ui">探す</span> を押し、見つかった機器を選びます。</span><span class="l-en">Open Apps → <span class="ui">Devices</span>. For a DigSpice, set the slide switch on the logger to <b>BLE</b>, tap <span class="ui">Search</span> and pick it.</span></span> <span class="dev d-android"><span class="l-ja">右下の Apps (四角が 4 つの絵) → <span class="ui">Devices</span> を開きます。デジスパイスは、本体のスライドスイッチを <b>BLE</b> にして <span class="ui">探す</span> を押し、見つかった機器を選びます。初めて探すときは、「付近のデバイス」の許可を求められます。</span><span class="l-en">Open Apps (four squares, bottom right) → <span class="ui">Devices</span>. For a DigSpice, set the slide switch on the logger to <b>BLE</b>, tap <span class="ui">Search</span> and pick it. The first time, Android asks for the "Nearby devices" permission.</span></span>
+      <figure class="phone dev d-iphone"><img class="l-ja" src="img/a3/phone-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/a3/phone-en-1.webp" alt="" loading="lazy"></figure>
+      <figure class="phone dev d-android"><img class="l-ja" src="img/a3/android-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/a3/android-en-1.webp" alt="" loading="lazy"></figure>
+    </li>
+    <li class="">
+      <span class="l-ja">ほかの機器は <span class="ui">機器の登録 (Bluetooth)</span> のタブ (<span class="ui">位置</span>・<span class="ui">センサー</span>・<span class="ui">カメラ</span>) から足します。<span class="ui">位置</span> は RaceBox・Drogger (ラップタイマーの位置の出どころ)、<span class="ui">センサー</span> は心拍計・OBD-II、<span class="ui">カメラ</span> は GoPro です。登録するときに「ファイル名用の名前」(例: obd_nd5rc) を付けると、センサーの値は走行の横の <code>&lt;走行&gt;.&lt;名前&gt;.csv</code> に記録されます (→ G1)。</span><span class="l-en">Add other devices from the tabs under <span class="ui">Devices (Bluetooth)</span>: <span class="ui">Position</span> for RaceBox and Drogger (position sources for the lap timer), <span class="ui">Sensor</span> for heart-rate monitors and OBD-II, <span class="ui">Camera</span> for GoPro. The "file name" you give (e.g. obd_nd5rc) names the sensor log saved next to the run as <code>&lt;run&gt;.&lt;name&gt;.csv</code> (→ G1).</span>
+    </li>
+    <li class="dev d-android">
+      <span class="l-ja">Drogger の DG-PRO1S など Bluetooth Classic の機器は、<span class="ui">位置</span> の <span class="ui">Drogger (Bluetooth Classic・DG-PRO1S など) を追加</span> を押し、Android の画面で機器を選んでペアリングします (60 秒のうちに済ませてください)。</span><span class="l-en">For Bluetooth Classic devices such as the Drogger DG-PRO1S, tap <span class="ui">Add Drogger (Bluetooth Classic, DG-PRO1S etc.)</span> under <span class="ui">Position</span>, then choose the device on the Android screen and pair it (within 60 seconds).</span>
+    </li>
+  </ol>
+
+  <h2 class="dev d-android"><span class="l-ja">ほかのアプリにも位置を流す (仮想の位置情報)</span><span class="l-en">Share position with other apps (mock location)</span></h2>
+
+  <ol class="steps dev d-android">
+    <li class="">
+      <span class="l-ja">デジスパイス・RaceBox・Drogger の位置を、Android の GPS の位置として、ほかのアプリ (地図・ナビなど) へ流せます。流すのは、ラップタイマーの「位置」に選んだ出どころ (デジスパイス・RaceBox・Drogger・ログの再生) の位置です。この端末の GPS は流しません。</span><span class="l-en">You can pass the position from a DigSpice, RaceBox or Drogger to other apps (maps, navigation and so on) as Android's GPS position. It shares the source chosen for "Position" in the lap timer (DigSpice, RaceBox, Drogger or log replay). This phone's own GPS is not shared.</span>
+    </li>
+    <li class="">
+      <span class="l-ja">はじめに、LapLoupe を「仮の現在地情報アプリ」に選びます。Android の設定の「デバイス情報」で「ビルド番号」を 7 回押して開発者向けオプションを入れ、開発者向けオプションの「仮の現在地情報アプリを選択」で LapLoupe を選びます。選んでいないときにスイッチを入れると、この手順と <span class="ui">開発者向けオプションを開く</span> が出ます。</span><span class="l-en">First, make LapLoupe the mock location app. In Android Settings &gt; About phone, tap "Build number" 7 times to turn on Developer options, then in Developer options choose LapLoupe under "Select mock location app". If you turn the switch on before that, these steps and <span class="ui">Open developer options</span> are shown.</span>
+    </li>
+    <li class="">
+      <span class="l-ja"><span class="ui">Devices</span> の <span class="ui">ほかのアプリにも位置を流す (仮想の位置情報)</span> のスイッチを入れます。流している間は通知が出て、画面を消しても・ほかのアプリを前にしても、切るまで続きます。止めるときは、スイッチを切るか、通知の <span class="ui">止める</span> を押します。最近使ったアプリの一覧から LapLoupe を払っても止まります。</span><span class="l-en">In <span class="ui">Devices</span>, turn on <span class="ui">Share position with other apps (mock location)</span>. While sharing, a notification is shown and sharing continues with the screen off or another app in front, until you turn it off. To stop, turn the switch off or tap <span class="ui">Stop</span> in the notification. Swiping LapLoupe away from recent apps also stops it.</span>
+    </li>
+    <li class="">
+      <span class="l-ja">ログの再生は、ラップタイマーの画面を開いている間だけ流します。入れた直後や、出どころの位置が 15 秒届かない間は、端末の GPS の位置のままです。入れている間は、ラップタイマーの「位置」で「この端末の GPS」を選べません。</span><span class="l-en">Log replay is shared only while the lap timer screen is open. Right after turning it on, and while no position arrives from the source for 15 seconds, other apps get the phone's own GPS. While it is on, this phone's GPS cannot be chosen for "Position" in the lap timer.</span>
+    </li>
+  </ol>
+
+  <div class="note dev d-android"><span class="l-ja">入れたままアプリを強制停止したときは、次に LapLoupe を開くまで、ほかのアプリに端末の GPS の位置が届きません。入れたまま「仮の現在地情報アプリ」の選択を外したときも同じで、LapLoupe を選び直すか、端末を再起動すると戻ります。</span><span class="l-en">If the app is force-stopped while sharing, other apps do not get the phone's GPS until you open LapLoupe again. The same happens if you change the mock location app while sharing; choose LapLoupe again or restart the phone to fix it.</span></div>
+
+  <div class="note dev d-desktop d-browser"><span class="l-ja">Bluetooth の機器の登録は、iPhone・Android のアプリだけです。デスクトップ版・ブラウザ版 (Chrome・Edge) では、デジスパイスを USB でつないで吸い出せます (→ B3)。</span><span class="l-en">Registering Bluetooth devices is only in the iPhone and Android apps. In the desktop app and in Chrome / Edge you can connect a DigSpice by USB and download its logs (→ B3).</span></div>
+
+  <div class="pager">
+    <a class="dev d-iphone d-android d-desktop d-browser" href="a2-screens.html" data-keep>← <span class="l-ja">画面の切り替え (タブ・Apps・サイドバー)</span><span class="l-en">Moving between screens (tabs, Apps, sidebar)</span></a>
+    <a class="dev d-iphone d-android d-desktop d-browser" href="b1-timer.html" data-keep><span class="l-ja">サーキットで測る (ラップタイマー)</span><span class="l-en">Timing at the circuit (lap timer)</span> →</a>
+  </div>
+</main>
+</body>
+</html>

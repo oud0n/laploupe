@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-ja="サーキットのラップタイム・走行ラインを比較する — LapLoupe の使い方" data-en="Compare lap times and racing lines — LapLoupe guide">サーキットのラップタイム・走行ラインを比較する — LapLoupe の使い方</title>
-<meta name="description" content="GPS の走行ログを使い、サーキットのラップタイム・走行ライン・車速を比較します。別の日や同じ走行の別の周で、どこで差がついたかを見ます。Car 1〜4 の 4 台まで重ねられます。">
+<title data-ja="ほかの周と比べる (Car 2〜4) — LapLoupe の使い方" data-en="Comparing laps (Car 2–4) — LapLoupe guide">ほかの周と比べる (Car 2〜4) — LapLoupe の使い方</title>
+<meta name="description" content="別の日の走行や、同じ走行の別の周を重ねて、どこで差がついたかを見ます。Car 1〜4 の 4 台まで重ねられます。">
 <link rel="canonical" href="https://oud0n.github.io/laploupe/help/d2-compare.html">
 <link rel="stylesheet" href="help.css">
 <script src="help.js" defer></script>
@@ -19,38 +19,36 @@
     <div class="switch" role="group" aria-label="language"><button data-set-lang="ja">日本語</button><button data-set-lang="en">English</button></div>
   </header>
 
-  <h1><span class="l-ja">サーキットのラップタイム・走行ラインを比較する</span><span class="l-en">Compare lap times and racing lines</span></h1>
-  <p class="lead"><span class="l-ja">GPS の走行ログを使い、サーキットのラップタイム・走行ライン・車速を比較します。別の日や同じ走行の別の周で、どこで差がついたかを見ます。Car 1〜4 の 4 台まで重ねられます。</span><span class="l-en">Compare lap times, racing lines and speed from GPS track logs. Overlay laps from the same run or different days to see where the time went. Up to four cars (Car 1–4).</span></p>
-
-  <figure class="video"><video data-src="video/V3_compare.mp4" controls playsinline muted preload="metadata"></video></figure>
+  <h1><span class="l-ja">ほかの周と比べる (Car 2〜4)</span><span class="l-en">Comparing laps (Car 2–4)</span></h1>
+  <p class="lead"><span class="l-ja">別の日の走行や、同じ走行の別の周を重ねて、どこで差がついたかを見ます。Car 1〜4 の 4 台まで重ねられます。</span><span class="l-en">Overlay a lap from another day, or another lap of the same run, to see where the time went. Up to four cars (Car 1–4).</span></p>
 
   <ol class="steps ">
-    <li class="dev d-iphone d-android d-desktop">
-      <span class="l-ja">走行を開いたまま、<span class="ui">走行</span> で同じコースの別の走行を押し、<span class="ui">Car 2 として足す</span> を押します (その走行のベストと比べます)。</span><span class="l-en">With a run open, open another run on the same course in <span class="ui">Runs</span> and press <span class="ui">Add as Car 2</span> (it compares with that run's best).</span>
-      <figure class="phone dev d-iphone d-android"><img class="l-ja" src="img/d2/phone-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/d2/phone-en-1.webp" alt="" loading="lazy"></figure>
-    </li>
-    <li class="dev d-browser">
-      <span class="l-ja">2 つのログを <span class="ui">ファイルを開く</span> で開き、<span class="ui">走行とコース</span> で Car 1・Car 2 に周を割り当てます。</span><span class="l-en">Open both logs with <span class="ui">Open file</span> and assign laps to Car 1 and Car 2 in <span class="ui">Runs &amp; course</span>.</span>
-      
-    </li>
     <li class="">
-      <span class="l-ja">速度のグラフに 2 本の線が重なり、下にタイム差のグラフが出ます。線が上にあるところほど、Car 1 (赤) が先を走っています。コースマップには Car 2 の位置も出ます。</span><span class="l-en">The speed graph shows both lines and a time-delta graph appears below; where it is above zero, Car 1 (red) is ahead. Car 2 also appears on the course map.</span>
-      <figure class="phone dev d-iphone d-android"><img class="l-ja" src="img/d2/phone-ja-2.webp" alt="" loading="lazy"><img class="l-en" src="img/d2/phone-en-2.webp" alt="" loading="lazy"></figure>
-      <figure class="dev d-desktop d-browser"><img class="l-ja" src="img/d2/desktop-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/d2/desktop-en-1.webp" alt="" loading="lazy"></figure>
-    </li>
-    <li class="">
-      <span class="l-ja">同じ走行のほかの周と比べるときは、<span class="ui">走行とコース</span> の Car 2〜4 に周を割り当てます。</span><span class="l-en">To compare with other laps of the same run, assign them to Car 2–4 in <span class="ui">Runs &amp; course</span>.</span>
-      
+      <span class="dev d-iphone d-android d-desktop"><span class="l-ja">解析の画面のいちばん下の <span class="ui">＋ ラップを足す</span> を押します。<span class="ui">ラップを選ぶ</span> の <span class="ui">ライブラリ</span> に、同じコースのほかの走行の周が、<span class="ui">読み込み済み</span> に開いている走行の周が並びます。比べる周の <span class="ui">2</span> (デスクトップ版は <span class="ui">Car 2</span>) を押すと Car 2 になります (<span class="ui">3</span>・<span class="ui">4</span> で Car 3・Car 4)。</span><span class="l-en">Tap <span class="ui">+ Add laps</span> in the bottom bar of Analysis. In <span class="ui">Choose laps</span>, <span class="ui">Library</span> lists laps from your other runs on the same course and <span class="ui">Open runs</span> the laps of the runs already open. Tap <span class="ui">2</span> on a lap (<span class="ui">Car 2</span> in the desktop app) to make it Car 2 (<span class="ui">3</span> and <span class="ui">4</span> for Car 3 and Car 4).</span></span> <span class="dev d-browser"><span class="l-ja">2 つのログを <span class="ui">ファイルを選ぶ</span> で開き、いちばん下の <span class="ui">＋ ラップを足す</span> の <span class="ui">ラップを選ぶ</span> で、周の <span class="ui">Car 2</span> を押して Car 2 にします。</span><span class="l-en">Open both logs with <span class="ui">Choose files</span>, then in <span class="ui">Choose laps</span> from <span class="ui">+ Add laps</span> at the bottom, tap <span class="ui">Car 2</span> on a lap to make it Car 2.</span></span>
+      <figure class="phone dev d-iphone"><img class="l-ja" src="img/d2/phone-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/d2/phone-en-1.webp" alt="" loading="lazy"></figure>
+      <figure class="phone dev d-android"><img class="l-ja" src="img/d2/android-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/d2/android-en-1.webp" alt="" loading="lazy"></figure>
+      <figure class="dev d-desktop"><img class="l-ja" src="img/d2/desktop-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/d2/desktop-en-1.webp" alt="" loading="lazy"></figure>
     </li>
     <li class="dev d-iphone d-android d-desktop">
-      <span class="l-ja">天候やタイヤをそろえて比べたいときは、先に走行の一覧を絞ってから選びます (→ C2)。</span><span class="l-en">To compare like with like, filter the run list by weather or tyres first (→ C2).</span>
-      
+      <span class="l-ja">Library の走行の詳細の <span class="ui">比較に追加 (Car 2)</span> でも足せます (走行を解析で開いているときに出ます。その走行のベストと比べます)。</span><span class="l-en">You can also use <span class="ui">Add to compare (Car 2)</span> in a run's details in the Library (shown while a run is open in Analysis; it compares with that run's best).</span>
+    </li>
+    <li class="">
+      <span class="l-ja">速度のグラフに Car ごとの線が重なり、右上に今の位置での Car ごとの速度が出ます。コースマップには Car 2 以降の位置も出ます。</span><span class="l-en">The speed graph shows a line per car, with each car's speed at the current position at the top right. The course map shows the other cars too.</span>
+      <figure class="phone dev d-iphone"><img class="l-ja" src="img/d2/phone-ja-2.webp" alt="" loading="lazy"><img class="l-en" src="img/d2/phone-en-2.webp" alt="" loading="lazy"></figure>
+      <figure class="phone dev d-android"><img class="l-ja" src="img/d2/android-ja-2.webp" alt="" loading="lazy"><img class="l-en" src="img/d2/android-en-2.webp" alt="" loading="lazy"></figure>
+      <figure class="dev d-desktop"><img class="l-ja" src="img/d2/desktop-ja-2.webp" alt="" loading="lazy"><img class="l-en" src="img/d2/desktop-en-2.webp" alt="" loading="lazy"></figure>
+    </li>
+    <li class="">
+      <span class="l-ja">外すときは、いちばん下の段のその Car の札を押し、<span class="ui">解除</span> を押します。</span><span class="l-en">To remove a car, tap its label in the bottom bar and tap <span class="ui">Clear</span>.</span>
+    </li>
+    <li class="dev d-iphone d-android d-desktop">
+      <span class="l-ja">天候やタイヤをそろえて比べたいときは、<span class="ui">ラップを選ぶ</span> の絞り込みか、ランキング (→ C3) で選びます。</span><span class="l-en">To compare like with like, use the filter in <span class="ui">Choose laps</span> or pick from the ranking (→ C3).</span>
     </li>
   </ol>
 
   <div class="pager">
-    <a href="d1-analysis.html" data-keep>← <span class="l-ja">解析の画面の見方</span><span class="l-en">Reading the analysis screen</span></a>
-    <a href="d3-details.html" data-keep><span class="l-ja">コーナー・ブレーキング・GG・値の帯</span><span class="l-en">Corners, braking, GG and value strips</span> →</a>
+    <a class="dev d-iphone d-android d-desktop d-browser" href="d1-analysis.html" data-keep>← <span class="l-ja">解析の画面の見方 (Analysis)</span><span class="l-en">Reading the Analysis screen</span></a>
+    <a class="dev d-iphone d-android d-desktop d-browser" href="d3-details.html" data-keep><span class="l-ja">コーナー・ブレーキング・GG・値の帯</span><span class="l-en">Corners, braking, GG and value strips</span> →</a>
   </div>
 </main>
 </body>

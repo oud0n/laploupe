@@ -23,26 +23,43 @@
   <p class="lead"><span class="l-ja">よくある困りごとと、直し方です。</span><span class="l-en">Common problems and how to fix them.</span></p>
 
   <h2><span class="l-ja">動画が黒いまま・「この時刻の映像はありません」と出る</span><span class="l-en">The video stays black or says "No footage at this time"</span></h2>
-  <p><span class="l-ja">動画が iCloud にだけあり、まだ端末に取り込まれていないことがあります。少し待つか、ファイルのアプリで取り込んでください。それでも出ないときは、動画とログの時刻がずれています (→ E2)。</span><span class="l-en">The video may be only in iCloud and not downloaded yet; wait a moment or download it in the Files app. If it still does not show, the video and log times are out of step (→ E2).</span></p>
+  <p><span class="dev d-iphone d-desktop d-browser"><span class="l-ja">動画が iCloud にだけあり、まだ端末に取り込まれていないことがあります。少し待つか、「ファイル」アプリで取り込んでください。それでも出ないときは、動画とログの時刻がずれています (→ E2)。</span><span class="l-en">The video may be only in iCloud and not downloaded yet; wait a moment or download it in the Files app. If it still does not show, the video and log times are out of step (→ E2).</span></span> <span class="dev d-android"><span class="l-ja">動画とログの時刻がずれていることがあります (→ E2)。動画のファイルが、走行と同じフォルダにあるかも確かめてください。</span><span class="l-en">The video and log times may be out of step (→ E2). Also check that the video file is in the same folder as the run.</span></span></p>
 
-  <h2><span class="l-ja">走行・動画を開くのが遅い (iPhone・iPad)</span><span class="l-en">Opening runs or videos is slow (iPhone / iPad)</span></h2>
-  <p><span class="l-ja">保管場所の digspice フォルダが iCloud にだけあると、開くたびに取り込むので遅くなります。「ファイル」アプリで digspice フォルダを長押しし、<span class="ui">ダウンロードを保持</span> を選んでください (→ A1)。大きな動画を iCloud から取り込んでいる間も、ほかのファイルの取り込みが後回しになり遅くなります。</span><span class="l-en">If the digspice folder in your storage is only in iCloud, it is downloaded each time and things slow down. Long-press the digspice folder in the Files app and choose <span class="ui">Keep Downloaded</span> (→ A1). While a large video downloads from iCloud, other files wait their turn too.</span></p>
+  <h2 class="dev d-iphone"><span class="l-ja">走行・動画を開くのが遅い (iPhone・iPad)</span><span class="l-en">Opening runs or videos is slow (iPhone / iPad)</span></h2>
+  <p class="dev d-iphone"><span class="l-ja">走行や動画が iCloud にだけあると、開くたびに取り込むので時間がかかります。大きな動画を iCloud から取り込んでいる間は、ほかのファイルの取り込みも後回しになります。よく開く走行のフォルダは、「ファイル」アプリで長押しして <span class="ui">ダウンロードを保持</span> を選んでおくと速くなります。</span><span class="l-en">Runs and videos that are only in iCloud are downloaded each time you open them. While a large video downloads, other files wait their turn too. For folders you open often, long-press them in the Files app and choose <span class="ui">Keep Downloaded</span>.</span></p>
 
   <h2><span class="l-ja">周が出ない・「コース未設定」と出る</span><span class="l-en">No laps, or "No course"</span></h2>
-  <p><span class="l-ja">知らない場所の走行です。開くと計測線を自動で置いて周を数えます。コースを選び直すときは <span class="ui">走行とコース</span> で選びます。</span><span class="l-en">The run is at an unknown place. Opening it places a timing line automatically and counts laps. To pick the course, use <span class="ui">Runs &amp; course</span>.</span></p>
+  <p><span class="l-ja">コースを特定できない走行です。開くと計測線を自動で設定し、周を数えます。決まった計測線で数えたいときは、Course の画面でコースを作ってください (→ I1)。</span><span class="l-en">The run is at an unknown place. Opening it places a timing line automatically and counts laps. To use a fixed timing line, create the course on the Course screen (→ I1).</span></p>
 
-  <h2><span class="l-ja">iPhone と PC で走行が違う</span><span class="l-en">Runs differ between iPhone and PC</span></h2>
-  <p><span class="l-ja">両方で同じ iCloud Drive の LapLoupe フォルダを保管場所に選んでいるか確かめてください (→ A1)。iCloud が写し終わるまで少しかかることがあります。</span><span class="l-en">Check that both use the same iCloud Drive LapLoupe folder as storage (→ A1). iCloud may take a little while to copy.</span></p>
+  <h2 class="dev d-iphone d-android d-desktop"><span class="l-ja">デジスパイスのコースのフォルダを置いたのに使われない</span><span class="l-en">The DigSpice course folder I put in storage is not used</span></h2>
+  <p class="dev d-iphone d-android d-desktop"><span class="l-ja">2.0 から、コースは保管場所の course フォルダに置きます。Course の画面の <span class="ui">コースを取り込む</span> で、もう一度取り込んでください (→ I1)。</span><span class="l-en">From 2.0, courses live in the course folder of your storage. Import them again with <span class="ui">Import courses</span> on the Course screen (→ I1).</span></p>
 
-  <h2><span class="l-ja">Mac で「壊れているため開けません」と出る</span><span class="l-en">macOS says the app is damaged</span></h2>
-  <p><span class="l-ja">v1.0.2 から Mac 版は署名付きなので、新しい版を入れ直してください。古い版のときは、インストールの説明 (GitHub の docs/install.md) の手順で開けます。</span><span class="l-en">From v1.0.2 the Mac build is signed; install the latest version. For an older version, follow the steps in the install guide (docs/install.md on GitHub).</span></p>
+  <h2 class="dev d-iphone d-desktop d-browser"><span class="l-ja">iPhone と PC で走行が違う</span><span class="l-en">Runs differ between iPhone and PC</span></h2>
+  <p class="dev d-iphone d-desktop d-browser"><span class="l-ja">両方で同じ iCloud Drive の LapLoupe フォルダを保管場所に選んでいるか確かめてください (→ A1)。iCloud が写し終わるまで少しかかることがあります。Library の丸い矢印 (<span class="ui">ライブラリを更新</span>) で読み直せます。</span><span class="l-en">Check that both use the same iCloud Drive LapLoupe folder as storage (→ A1). iCloud may take a little while to copy. The round arrow in the Library (<span class="ui">Refresh library</span>) re-reads it.</span></p>
+
+  <h2 class="dev d-android"><span class="l-ja">Android と PC で走行が違う</span><span class="l-en">Runs differ between Android and PC</span></h2>
+  <p class="dev d-android"><span class="l-ja">Android の保管場所は端末の中か SD カードなので、PC の保管場所とは自動でそろいません。PC でも開くときは、サーキットのフォルダごと PC の保管場所へ写してください (→ A1)。</span><span class="l-en">Android storage is on the phone or an SD card, so it is not synced with the PC's storage folder. To open runs on the PC, copy the circuit folders to the PC's storage folder (→ A1).</span></p>
+
+  <h2 class="dev d-android"><span class="l-ja">保管場所のフォルダを選べない・「ライブラリを開けません」と出る</span><span class="l-en">Cannot choose a storage folder, or "Cannot open the library"</span></h2>
+  <p class="dev d-android"><span class="l-ja">フォルダを保管場所にするには「すべてのファイルへのアクセス」の許可が要ります。Android の設定で LapLoupe に許可してください。Google ドライブなど、端末の中にないフォルダは選べません。起動のときの窓の <span class="ui">この端末を使う</span> を押すと、保管場所をアプリの中に戻して開きます (選んだフォルダの中は変わりません)。</span><span class="l-en">Using a folder for storage needs the "All files access" permission; allow it for LapLoupe in Android Settings. Folders that are not on the phone, such as Google Drive, cannot be used. On the start-up message, <span class="ui">Use this phone</span> switches storage back to inside the app and opens it (the chosen folder is left as it is).</span></p>
+
+  <h2><span class="l-ja">「古いバージョンのライブラリです」と出る</span><span class="l-en">"This library is from an older version"</span></h2>
+  <p><span class="l-ja">1.x で使っていた保管場所を、2.0 の形に移します。移すと元に戻せないので、控えが要るときは <span class="ui">いいえ</span> で閉じて、フォルダを別の場所に写してから開き直してください。移している間は、ほかの端末で同じ保管場所を開かないでください。</span><span class="l-en">A storage folder used with 1.x is converted to the 2.0 format. This cannot be undone, so if you want a backup, choose <span class="ui">No</span>, copy the folder somewhere else and open the app again. Do not open the same storage folder on another device while it is being converted.</span></p>
+
+  <h2 class="dev d-android"><span class="l-ja">タイマーに「裏では測れません」と出る</span><span class="l-en">The timer says "No background timing"</span></h2>
+  <p class="dev d-android"><span class="l-ja">Android が、裏で測るのを許さなかったときです (位置や付近のデバイスの許可が無いときなど)。画面を消さず、アプリを前に出したまま測ってください (→ B1)。</span><span class="l-en">Android did not allow timing in the background (for example, location or nearby devices permission is missing). Keep the screen on and the app in front while timing (→ B1).</span></p>
+
+  <h2 class="dev d-android"><span class="l-ja">新しい版を入れられない</span><span class="l-en">Cannot install a new version</span></h2>
+  <p class="dev d-android"><span class="l-ja">「不明なアプリのインストール」の許可が要ります。更新の窓の <span class="ui">設定を開く</span> で LapLoupe を許可して戻り、<span class="ui">入れる</span> を押してください (→ A1)。</span><span class="l-en">LapLoupe needs the "Install unknown apps" permission. Tap <span class="ui">Open Settings</span> in the update message, allow LapLoupe, come back and tap <span class="ui">Install</span> (→ A1).</span></p>
+
+  <h2 class="dev d-android"><span class="l-ja">ほかのアプリで現在地が動かない (仮想の位置情報)</span><span class="l-en">Other apps' location does not move (mock location)</span></h2>
+  <p class="dev d-android"><span class="l-ja"><span class="ui">ほかのアプリにも位置を流す</span> を入れたまま LapLoupe を強制停止したときや、「仮の現在地情報アプリ」の選択を外したときに起きます。LapLoupe を開き直すか、LapLoupe を選び直すか、端末を再起動してください (→ A3)。</span><span class="l-en">This happens if LapLoupe was force-stopped while <span class="ui">Share position with other apps</span> was on, or if the mock location app was changed. Open LapLoupe again, choose LapLoupe again, or restart the phone (→ A3).</span></p>
 
   <h2><span class="l-ja">不具合を見つけた・要望がある</span><span class="l-en">Found a bug or have a request</span></h2>
   <p><span class="l-ja">GitHub の Issue でお知らせください: https://github.com/oud0n/laploupe/issues</span><span class="l-en">Please open a GitHub issue: https://github.com/oud0n/laploupe/issues</span></p>
 
   <div class="pager">
-    <a href="h1-duo.html" data-keep>← <span class="l-ja">折りたたみの iPhone (Duo)</span><span class="l-en">The folding iPhone (Duo)</span></a>
-    
+    <a class="dev d-iphone d-android d-desktop d-browser" href="i1-course.html" data-keep>← <span class="l-ja">コースを作る・直す (Course)</span><span class="l-en">Creating and editing courses (Course)</span></a>
   </div>
 </main>
 </body>

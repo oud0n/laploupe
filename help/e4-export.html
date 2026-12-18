@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-ja="車載動画に速度・Gメーターを重ねて書き出す — LapLoupe の使い方" data-en="Export onboard video with speed and G-force overlays — LapLoupe guide">車載動画に速度・Gメーターを重ねて書き出す — LapLoupe の使い方</title>
-<meta name="description" content="パソコンのデスクトップ版・ブラウザ版で、車載動画に速度・G などのメーターを重ねて書き出します。メーターだけの透明な動画も、YouTube や動画の編集ソフトで使えます。">
+<title data-ja="動画を書き出す — LapLoupe の使い方" data-en="Exporting video — LapLoupe guide">動画を書き出す — LapLoupe の使い方</title>
+<meta name="description" content="メーターを焼き込んだ動画を書き出して、YouTube や動画の編集ソフトで使えます。">
 <link rel="canonical" href="https://oud0n.github.io/laploupe/help/e4-export.html">
 <link rel="stylesheet" href="help.css">
 <script src="help.js" defer></script>
@@ -19,31 +19,41 @@
     <div class="switch" role="group" aria-label="language"><button data-set-lang="ja">日本語</button><button data-set-lang="en">English</button></div>
   </header>
 
-  <h1><span class="l-ja">車載動画に速度・Gメーターを重ねて書き出す</span><span class="l-en">Export onboard video with speed and G-force overlays</span></h1>
-  <p class="lead"><span class="l-ja">パソコンのデスクトップ版・ブラウザ版で、車載動画に速度・G などのメーターを重ねて書き出します。メーターだけの透明な動画も、YouTube や動画の編集ソフトで使えます。</span><span class="l-en">On a computer, use the desktop app or browser to export onboard video with speed and G-force overlays, or gauges only on a transparent background for YouTube or your video editor.</span></p>
+  <h1><span class="l-ja">動画を書き出す</span><span class="l-en">Exporting video</span></h1>
+  <p class="lead"><span class="dev d-desktop d-browser"><span class="l-ja">メーターを焼き込んだ動画や、メーターだけの透明な動画を書き出して、YouTube や動画の編集ソフトで使えます。</span><span class="l-en">Export video with the gauges burned in, or gauges only on a transparent background for YouTube or your video editor.</span></span> <span class="dev d-iphone d-android"><span class="l-ja">メーターを焼き込んだ動画を書き出して、YouTube や動画の編集ソフトで使えます。</span><span class="l-en">Export video with the gauges burned in for YouTube or your video editor.</span></span></p>
 
-  <figure class="video"><video data-src="video/V5_layout_export.mp4" controls playsinline muted preload="metadata"></video></figure>
-
-  <ol class="steps dev d-desktop d-browser">
+  <ol class="steps dev d-desktop">
     <li class="">
-      <span class="l-ja">動画の画面の <span class="ui">書き出す</span> を押します。範囲は <span class="ui">周</span>・<span class="ui">動画全体</span>・<span class="ui">時間で範囲を決める</span> から選びます。時間で決めるときは、開始・終了を分:秒で書くか、<span class="ui">今の位置</span> で入れます。</span><span class="l-en">Press <span class="ui">Export</span> on the video screen. Choose the range: the lap, <span class="ui">Whole video</span> or <span class="ui">Choose a time range</span>; for a time range, type start and end (min:sec) or use <span class="ui">Current position</span>.</span>
+      <span class="l-ja">動画の画面の上の歯車を押し、<span class="ui">書き出す</span> を押します。<span class="ui">書き出し範囲:</span> で周・<span class="ui">動画全体</span>・<span class="ui">時間で範囲を決める</span> から選びます。時間で決めるときは、開始・終了を分:秒で書くか、<span class="ui">今の位置</span> で入れます。周を選んでフレームごとに書き出すと、前後に 10 秒ずつ足します。</span><span class="l-en">Click the gear at the top of the video screen, then <span class="ui">Export</span>. Under <span class="ui">Range:</span> choose the lap, <span class="ui">Whole video</span> or <span class="ui">Choose a time range</span>; for a time range, type start and end (min:sec) or use <span class="ui">Current position</span>. Frame-by-frame lap exports add 10 s before and after the lap.</span>
       <figure class="dev d-desktop"><img class="l-ja" src="img/e4/desktop-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/e4/desktop-en-1.webp" alt="" loading="lazy"></figure>
     </li>
     <li class="">
-      <span class="l-ja">書き出しの方式を選びます。<span class="ui">メーターだけ・背景は透明</span> は Premiere・DaVinci Resolve などで動画に重ねる用、<span class="ui">動画にメーターを焼き込む</span> はそのまま見られる MP4 です。</span><span class="l-en">Pick the method: <span class="ui">Gauges only, transparent</span> to overlay in Premiere, DaVinci Resolve and the like, or <span class="ui">Burn meters into the video</span> for a ready-to-watch MP4.</span>
-      
+      <span class="l-ja"><span class="ui">書き出しの方式:</span> を選びます。<span class="ui">メーターだけ・背景は透明</span> は、動画に重ねるための PNG 連番の ZIP (対応する環境では透明 WebM も選べます) です。メーターを動画に焼き込むと MP4、画面をリアルタイムに録画する方式では環境により MP4 または WebM になります。</span><span class="l-en">Pick <span class="ui">Export method:</span>: <span class="ui">Gauges only, transparent</span> makes a PNG sequence ZIP for compositing. Transparent WebM is available on supported systems. Burning the gauges into the video makes an MP4. Real-time capture makes an MP4 or WebM depending on the system.</span>
     </li>
     <li class="">
-      <span class="l-ja">メーターの並び・出す部品・比べる周・解像度・フレームレートを選び、<span class="ui">書き出し開始</span> を押します。</span><span class="l-en">Choose the meter layout, parts, comparison lap, resolution and frame rate, then press <span class="ui">Start export</span>.</span>
-      
+      <span class="l-ja"><span class="ui">メーターの並び:</span>・<span class="ui">重ねる部品:</span>・<span class="ui">比べる周:</span>・<span class="ui">解像度:</span>・<span class="ui">フレームレート:</span> を選び、<span class="ui">書き出し開始</span> を押します。できた物は、ダウンロードのフォルダに入ります。</span><span class="l-en">Choose the meter layout, parts, comparison lap, resolution and frame rate, then press <span class="ui">Start export</span>. The file goes to your Downloads folder.</span>
     </li>
   </ol>
 
-  <div class="note dev d-iphone d-android"><span class="l-ja">書き出しは、デスクトップ版・ブラウザ版 (パソコン) で行います。</span><span class="l-en">Exporting is done in the desktop app or the browser on a computer.</span></div>
+  <div class="note dev d-browser"><span class="l-ja">書き出しは、デスクトップ版とアプリだけです (ブラウザ版には動画の画面がありません)。</span><span class="l-en">Export is only in the desktop app and the mobile apps (the browser version has no video screen).</span></div>
+
+  <div class="note dev d-iphone d-android"><span class="dev d-iphone"><span class="l-ja">書き出しは、iPad など幅の広い画面の動画の画面でできます。iPhone の画面では <span class="ui">書き出す</span> が出ないので、iPad かパソコンのデスクトップ版で書き出してください。</span><span class="l-en">Export is available on the video screen of wide screens such as iPad. iPhone does not show <span class="ui">Export</span>; use an iPad or the desktop app on a computer instead.</span></span> <span class="dev d-android"><span class="l-ja">書き出しは、幅の広い画面 (大きなタブレットを横にしたときなど) の動画の画面でできます。スマートフォンの画面では <span class="ui">書き出す</span> が出ないので、パソコンのデスクトップ版で書き出してください。</span><span class="l-en">Export is available on the video screen of wide screens (a large tablet held sideways, for example). Phones do not show <span class="ui">Export</span>; use the desktop app on a computer instead.</span></span></div>
+
+  <ol class="steps dev d-iphone d-android">
+    <li class="">
+      <span class="l-ja">動画の画面の上の歯車を押し、<span class="ui">書き出す</span> を押します。<span class="ui">書き出し範囲:</span> で周・<span class="ui">動画全体</span>・<span class="ui">時間で範囲を決める</span> から選びます。時間で決めるときは、開始・終了を書くか、<span class="ui">今の位置</span> で入れます。</span><span class="l-en">Tap the gear at the top of the video screen, then <span class="ui">Export</span>. Under <span class="ui">Range:</span> choose the lap, <span class="ui">Whole video</span> or <span class="ui">Choose a time range</span>; for a time range, type start and end or use <span class="ui">Current position</span>.</span>
+    </li>
+    <li class="">
+      <span class="l-ja"><span class="ui">メーターの並び:</span>・<span class="ui">重ねる部品:</span>・<span class="ui">比べる周:</span>・<span class="ui">解像度:</span>・<span class="ui">フレームレート:</span> を選び、<span class="ui">書き出し開始</span> を押します。枠が 2 つ以上のときは、今の枠の並びのまま書き出せます。</span><span class="l-en">Choose the meter layout, parts, comparison lap, resolution and frame rate, then tap <span class="ui">Start export</span>. With two or more tiles you can export the current tile layout as it is.</span>
+    </li>
+    <li class="">
+      <span class="dev d-iphone"><span class="l-ja">iOS 26 以降は、書き出している間に画面を消しても・ほかのアプリを前にしても続きます。終わると共有の画面が出るので、<span class="ui">“ファイル”に保存</span> などで保存してください。</span><span class="l-en">From iOS 26, export continues with the screen off or another app in front. When it finishes the share sheet opens; save it with <span class="ui">Save to Files</span> or another app.</span></span> <span class="dev d-android"><span class="l-ja">書き出している間は、画面を消しても・ほかのアプリを前にしても続きます (通知に進み具合と <span class="ui">取り消す</span> が出ます)。終わると共有の画面が出るので、保存先のアプリを選んで保存してください。裏で終わったときは、LapLoupe を前に出したときに共有の画面が出ます。</span><span class="l-en">Export continues with the screen off or another app in front (the notification shows progress and <span class="ui">Cancel</span>). When it finishes the share sheet opens; choose an app to save it to. If it finished in the background, the share sheet opens when you bring LapLoupe back to the front.</span></span>
+    </li>
+  </ol>
 
   <div class="pager">
-    <a href="e3-compare.html" data-keep>← <span class="l-ja">動画で比べる</span><span class="l-en">Comparing with video</span></a>
-    <a href="f1-layout.html" data-keep><span class="l-ja">車載動画のメーター部品・配置・色をカスタマイズする</span><span class="l-en">Customise video overlay gauges and layouts</span> →</a>
+    <a class="dev d-iphone d-android d-desktop d-browser" href="e3-compare.html" data-keep>← <span class="l-ja">動画で比べる</span><span class="l-en">Comparing with video</span></a>
+    <a class="dev d-iphone d-android d-desktop d-browser" href="f1-layout.html" data-keep><span class="l-ja">メーターの配置を作る</span><span class="l-en">Designing the meter layout</span> →</a>
   </div>
 </main>
 </body>

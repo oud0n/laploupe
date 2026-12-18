@@ -24,26 +24,27 @@
 
   <ol class="steps ">
     <li class="">
-      <span class="l-ja"><b>コーナー</b>: コーナーごとの進入・ボトム・脱出の速度と、いちばん小さい曲がりの半径 (R) です。行を押すとその場所へ動きます。</span><span class="l-en"><b>Corners</b>: entry, minimum and exit speed and the tightest radius (R) for each corner. Click a row to jump there.</span>
-      <figure class="phone dev d-iphone d-android"><img class="l-ja" src="img/d3/phone-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/d3/phone-en-1.webp" alt="" loading="lazy"></figure>
+      <span class="l-ja"><b>コーナー</b>: コーナーごとの進入・ボトム・脱出の速度と、いちばん小さい曲がりの半径 (R) です。Car 2 があれば Car 1 との差も出ます。行を押すとその場所へ動きます。</span><span class="l-en"><b>Corners</b>: entry, minimum and exit speed and the tightest radius (R) for each corner, with the gap to Car 1 when Car 2 is added. Tap a row to jump there.</span>
+      <figure class="phone dev d-iphone"><img class="l-ja" src="img/d3/phone-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/d3/phone-en-1.webp" alt="" loading="lazy"></figure>
+      <figure class="phone dev d-android"><img class="l-ja" src="img/d3/android-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/d3/android-en-1.webp" alt="" loading="lazy"></figure>
     </li>
     <li class="">
-      <span class="l-ja"><b>ブレーキング</b>: ブレーキの区間ごとに、始めた位置・速度の落ち方・止まるまでの距離・いちばん強い減速 G を出します。</span><span class="l-en"><b>Braking</b>: for each braking zone, where it started, the speed drop, the distance and the peak deceleration.</span>
-      <figure class="phone dev d-iphone d-android"><img class="l-ja" src="img/d3/phone-ja-2.webp" alt="" loading="lazy"><img class="l-en" src="img/d3/phone-en-2.webp" alt="" loading="lazy"></figure>
+      <span class="l-ja"><b>ブレーキング</b>: ブレーキの区間ごとに、始めた位置・制動の距離・いちばん強い減速 G などを出します (GPS の速度からの推定です)。</span><span class="l-en"><b>Braking</b>: for each braking zone, where it started, the braking distance, the peak deceleration and more (estimated from GPS speed).</span>
+      <figure class="phone dev d-iphone"><img class="l-ja" src="img/d3/phone-ja-2.webp" alt="" loading="lazy"><img class="l-en" src="img/d3/phone-en-2.webp" alt="" loading="lazy"></figure>
+      <figure class="phone dev d-android"><img class="l-ja" src="img/d3/android-ja-2.webp" alt="" loading="lazy"><img class="l-en" src="img/d3/android-en-2.webp" alt="" loading="lazy"></figure>
     </li>
     <li class="">
       <span class="l-ja"><b>GG</b>: 縦と横の G の散らばりです。外側の円 (限界円) に近いほど、タイヤを使い切っています。</span><span class="l-en"><b>GG</b>: the spread of longitudinal and lateral G. The closer to the outer circle, the more grip you are using.</span>
-      
     </li>
     <li class="">
-      <span class="l-ja"><b>値の帯</b>: 速度のグラフの上の <span class="ui">値の帯</span> から、アクセル・ブレーキ・回転数・ステアリング角などを選ぶと、グラフの下に細い帯で出ます (4 つまで。帯ごとに自分の目盛りです)。記録のあるログだけ出ます (→ G1)。</span><span class="l-en"><b>Value strips</b>: choose throttle, brake, RPM, steering and more from <span class="ui">Strips</span> above the speed graph to show them as thin strips underneath (up to four, each with its own scale). Only for logs that record them (→ G1).</span>
-      <figure class="dev d-desktop d-browser"><img class="l-ja" src="img/d3/desktop-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/d3/desktop-en-1.webp" alt="" loading="lazy"></figure>
+      <span class="dev d-iphone d-android"><span class="l-ja"><b>値の帯</b>: 速度のグラフの右上の歯車 (<span class="ui">表示の設定</span>) を押し、<span class="ui">値の帯</span> でアクセル・ブレーキ・回転数・ステアリング角などを選ぶと、グラフの下に細い帯で出ます (4 つまで。帯ごとに自分の目盛りです)。記録のあるログだけ出ます (→ G1)。</span><span class="l-en"><b>Value strips</b>: tap the gear (<span class="ui">Display settings</span>) at the top right of the speed graph and choose throttle, brake, RPM, steering and more under <span class="ui">Strips</span> to show them as thin strips underneath (up to four, each with its own scale). Only for logs that record them (→ G1).</span></span> <span class="dev d-desktop d-browser"><span class="l-ja"><b>値の帯</b>: 速度のグラフの上の <span class="ui">値の帯</span> から、アクセル・ブレーキ・回転数・ステアリング角などを選ぶと、グラフの下に細い帯で出ます (4 つまで。帯ごとに自分の目盛りです)。記録のあるログだけ出ます (→ G1)。</span><span class="l-en"><b>Value strips</b>: choose throttle, brake, RPM, steering and more from <span class="ui">Strips</span> above the speed graph to show them as thin strips underneath (up to four, each with its own scale). Only for logs that record them (→ G1).</span></span>
+      <figure class="dev d-desktop"><img class="l-ja" src="img/d3/desktop-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/d3/desktop-en-1.webp" alt="" loading="lazy"></figure>
     </li>
   </ol>
 
   <div class="pager">
-    <a href="d2-compare.html" data-keep>← <span class="l-ja">サーキットのラップタイム・走行ラインを比較する</span><span class="l-en">Compare lap times and racing lines</span></a>
-    <a href="e1-video.html" data-keep><span class="l-ja">動画を見る</span><span class="l-en">Watching videos</span> →</a>
+    <a class="dev d-iphone d-android d-desktop d-browser" href="d2-compare.html" data-keep>← <span class="l-ja">ほかの周と比べる (Car 2〜4)</span><span class="l-en">Comparing laps (Car 2–4)</span></a>
+    <a class="dev d-iphone d-android d-desktop d-browser" href="e1-video.html" data-keep><span class="l-ja">動画を見る (Video)</span><span class="l-en">Watching videos (Video)</span> →</a>
   </div>
 </main>
 </body>

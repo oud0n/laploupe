@@ -8,6 +8,13 @@
   var device = q.get('device') || store.get('help_device') || guessDevice;
   var lang = q.get('lang') || store.get('help_lang') || guessLang;
   var root = document.documentElement;
+  // アプリの中: iOS は laploupe://、Android は同梱の物を返す予約のホスト (WebViewAssetLoader)
+  var inApp = location.protocol === 'laploupe:' || location.hostname === 'appassets.androidplatform.net';
+  var csvEditor = inApp && q.get('csvEditor') === '1';
+  if (csvEditor) {
+    document.querySelector('.csv-editor')?.classList.add('d-' + device);
+    document.querySelector('.csv-reader')?.classList.remove('d-' + device);
+  }
   function apply() {
     root.setAttribute('data-device', device);
     root.setAttribute('data-lang', lang);
@@ -17,11 +24,13 @@
     var t = document.querySelector('title[data-ja]');
     if (t) document.title = t.getAttribute(lang === 'en' ? 'data-en' : 'data-ja');
     // ページの間のリンクにも、今の端末・言語を付ける
-    document.querySelectorAll('a[data-keep]').forEach(function (a) { var u = new URL(a.getAttribute('href'), location.href); u.searchParams.set('device', device); u.searchParams.set('lang', lang); a.href = u.pathname.split('/').pop() + u.search; });
+    document.querySelectorAll('a[data-keep]').forEach(function (a) { var u = new URL(a.getAttribute('href'), location.href); u.searchParams.set('device', device); u.searchParams.set('lang', lang); if (csvEditor) u.searchParams.set('csvEditor', '1'); a.href = u.pathname.split('/').pop() + u.search; });
   }
   apply();
-  // アプリの中 (laploupe://) では動画を入れていないので、公開しているページの動画を開く
-  if (location.protocol === 'laploupe:') {
+  // アプリの中では動画を入れていないので、公開しているページの動画を開く。
+  // 端末と言語はアプリが渡すので、切り替えは隠す (help.css の data-in-app)
+  if (inApp) {
+    root.setAttribute('data-in-app', '');
     document.querySelectorAll('video[data-src]').forEach(function (v) { v.src = 'https://oud0n.github.io/laploupe/help/' + v.getAttribute('data-src'); });
   } else {
     document.querySelectorAll('video[data-src]').forEach(function (v) { v.src = v.getAttribute('data-src'); });

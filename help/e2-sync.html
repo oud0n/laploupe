@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-ja="GoPro・車載動画と GPS ログを同期する — LapLoupe の使い方" data-en="Sync onboard video with GPS logs — LapLoupe guide">GoPro・車載動画と GPS ログを同期する — LapLoupe の使い方</title>
-<meta name="description" content="GoPro などの車載動画を GPS の走行ログと同期します。ふつうは、撮影の時刻や GoPro の GPS で自動で合います。ずれているときだけ、合わせる で直します。直した結果は走行に覚え、ほかの端末でも同じに開きます。">
+<title data-ja="動画とログを合わせる — LapLoupe の使い方" data-en="Syncing video and log — LapLoupe guide">動画とログを合わせる — LapLoupe の使い方</title>
+<meta name="description" content="ふつうは、動画の撮影の時刻や GoPro の GPS で自動で合います。ずれているときだけ、合わせる で直します。直した結果は走行に覚え、ほかの端末でも同じに開きます。">
 <link rel="canonical" href="https://oud0n.github.io/laploupe/help/e2-sync.html">
 <link rel="stylesheet" href="help.css">
 <script src="help.js" defer></script>
@@ -19,30 +19,32 @@
     <div class="switch" role="group" aria-label="language"><button data-set-lang="ja">日本語</button><button data-set-lang="en">English</button></div>
   </header>
 
-  <h1><span class="l-ja">GoPro・車載動画と GPS ログを同期する</span><span class="l-en">Sync onboard video with GPS logs</span></h1>
-  <p class="lead"><span class="l-ja">GoPro などの車載動画を GPS の走行ログと同期します。ふつうは、撮影の時刻や GoPro の GPS で自動で合います。ずれているときだけ、<span class="ui">合わせる</span> で直します。直した結果は走行に覚え、ほかの端末でも同じに開きます。</span><span class="l-en">Sync GoPro and other onboard video with GPS track logs. Normally the video syncs automatically from its timestamp or GoPro GPS. Only if it is off, fix it with <span class="ui">Sync</span>. The result is saved with the run and used on your other devices too.</span></p>
+  <h1><span class="l-ja">動画とログを合わせる</span><span class="l-en">Syncing video and log</span></h1>
+  <p class="lead"><span class="l-ja">ふつうは、動画の撮影の時刻や GoPro の GPS で自動で合います。ずれているときだけ、<span class="ui">合わせる</span> で直します。直した結果は走行に覚え、ほかの端末でも同じに開きます。</span><span class="l-en">Normally the video syncs automatically from its timestamp or GoPro GPS. Only if it is off, fix it with <span class="ui">Sync</span>. The result is saved with the run and used on your other devices too.</span></p>
 
-  <figure class="video"><video data-src="video/V2_sync.mp4" controls playsinline muted preload="metadata"></video></figure>
+  <div class="note dev d-browser"><span class="l-ja">この画面は、ブラウザ版にはありません (保管場所を使えないため)。デスクトップ版か、iPhone・Android のアプリで使えます。</span><span class="l-en">This screen is not in the browser version (it cannot use a storage folder). Use the desktop app or the iPhone / Android app.</span></div>
 
-  <ol class="steps ">
+  <ol class="steps dev d-iphone d-android d-desktop">
     <li class="">
-      <span class="l-ja">動画の画面で <span class="ui">合わせる</span> を押します。動画とログのタイムゾーン、<span class="ui">再同期</span>、動画とログが重なっている範囲のタイムラインが出ます。</span><span class="l-en">Press <span class="ui">Sync</span> on the video screen. You get the video and GPS time zones, <span class="ui">Resync</span> and a timeline of where video and log overlap.</span>
-      <figure class="phone dev d-iphone d-android"><img class="l-ja" src="img/e2/phone-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/e2/phone-en-1.webp" alt="" loading="lazy"></figure>
-      <figure class="dev d-desktop d-browser"><img class="l-ja" src="img/e2/desktop-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/e2/desktop-en-1.webp" alt="" loading="lazy"></figure>
+      <span class="l-ja">動画の画面の上の歯車を押し、<span class="ui">合わせる</span> を押します。動画とログのタイムゾーン (<span class="ui">動画TZ:</span>・<span class="ui">GPS TZ:</span>)、<span class="ui">再同期</span>、<span class="ui">ピン留め同期</span> が出て、窓を閉じると、動画とログが重なっている範囲のタイムラインと <span class="ui">オフセット:</span> が出ます。</span><span class="l-en">Tap the gear at the top of the video screen, then <span class="ui">Sync</span>. You get the video and GPS time zones, <span class="ui">Resync</span> and <span class="ui">Pin sync</span>; close the window to see a timeline of where video and log overlap and the <span class="ui">Offset:</span> controls.</span>
+      <figure class="phone dev d-iphone"><img class="l-ja" src="img/e2/phone-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/e2/phone-en-1.webp" alt="" loading="lazy"></figure>
+      <figure class="phone dev d-android"><img class="l-ja" src="img/e2/android-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/e2/android-en-1.webp" alt="" loading="lazy"></figure>
+      <figure class="dev d-desktop"><img class="l-ja" src="img/e2/desktop-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/e2/desktop-en-1.webp" alt="" loading="lazy"></figure>
     </li>
     <li class="">
       <span class="l-ja">動画の時刻が何時間もずれているときは、タイムゾーンを直して <span class="ui">再同期</span> を押します。</span><span class="l-en">If the video is off by hours, fix the time zone and press <span class="ui">Resync</span>.</span>
-      
     </li>
     <li class="">
-      <span class="l-ja">少しずれているときは、<span class="ui">オフセット</span> の <span class="ui">-1s</span> <span class="ui">-0.05s</span> <span class="ui">+0.05s</span> <span class="ui">+1s</span> で合わせます。動画を計測線などはっきりした場面に止め、ログの位置もそこに合わせてから <span class="ui">現フレームで同期</span> を押しても合わせられます。</span><span class="l-en">For small offsets, nudge with <span class="ui">-1s</span> <span class="ui">-0.05s</span> <span class="ui">+0.05s</span> <span class="ui">+1s</span> under <span class="ui">Offset</span>. Or pause the video at a clear moment (crossing the line), move the log to the same place and press <span class="ui">Sync to this frame</span>.</span>
-      
+      <span class="l-ja">少しずれているときは、<span class="ui">オフセット:</span> の <span class="ui">-1s</span> <span class="ui">-0.05s</span> <span class="ui">+0.05s</span> <span class="ui">+1s</span> で合わせます。動画を計測線などはっきりした場面に止め、ログの位置もそこに合わせてから <span class="ui">現フレームで同期</span> を押しても合わせられます。</span><span class="l-en">For small offsets, nudge with <span class="ui">-1s</span> <span class="ui">-0.05s</span> <span class="ui">+0.05s</span> <span class="ui">+1s</span> next to <span class="ui">Offset:</span>. Or pause the video at a clear moment (crossing the line), move the log to the same place and press <span class="ui">Sync to this frame</span>.</span>
+    </li>
+    <li class="">
+      <span class="l-ja"><span class="ui">ピン留め同期</span> は、止めた場所 (例: 1 コーナーの頂点) を名前付きのピンとして残し、ずれを固定します。</span><span class="l-en"><span class="ui">Pin sync</span> saves the paused spot (for example, the apex of turn 1) as a named pin and fixes the offset there.</span>
     </li>
   </ol>
 
   <div class="pager">
-    <a href="e1-video.html" data-keep>← <span class="l-ja">動画を見る</span><span class="l-en">Watching videos</span></a>
-    <a href="e3-compare.html" data-keep><span class="l-ja">動画で比べる</span><span class="l-en">Comparing with video</span> →</a>
+    <a class="dev d-iphone d-android d-desktop d-browser" href="e1-video.html" data-keep>← <span class="l-ja">動画を見る (Video)</span><span class="l-en">Watching videos (Video)</span></a>
+    <a class="dev d-iphone d-android d-desktop d-browser" href="e3-compare.html" data-keep><span class="l-ja">動画で比べる</span><span class="l-en">Comparing with video</span> →</a>
   </div>
 </main>
 </body>

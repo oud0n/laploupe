@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ja" data-lang="ja" data-device="iphone">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-ja="Garage (車種とタイヤ) と Trash (ゴミ箱) — LapLoupe の使い方" data-en="Garage (cars and tyres) and Trash — LapLoupe guide">Garage (車種とタイヤ) と Trash (ゴミ箱) — LapLoupe の使い方</title>
+<meta name="description" content="Garage に車種とタイヤを登録しておくと、走行の情報で選ぶだけで書けます。消した走行は Trash に 30 日残り、戻せます。">
+<link rel="canonical" href="https://oud0n.github.io/laploupe/help/c4-garage-trash.html">
+<link rel="stylesheet" href="help.css">
+<script src="help.js" defer></script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="home" href="index.html" data-keep><span class="l-ja">LapLoupe の使い方</span><span class="l-en">LapLoupe guide</span></a>
+    <div class="switch" role="group" aria-label="device">
+      <button data-set-device="iphone">iPhone</button><button data-set-device="android">Android</button><button data-set-device="desktop"><span class="l-ja">デスクトップ</span><span class="l-en">Desktop</span></button><button data-set-device="browser"><span class="l-ja">ブラウザ</span><span class="l-en">Browser</span></button>
+    </div>
+    <div class="switch" role="group" aria-label="language"><button data-set-lang="ja">日本語</button><button data-set-lang="en">English</button></div>
+  </header>
+
+  <h1><span class="l-ja">Garage (車種とタイヤ) と Trash (ゴミ箱)</span><span class="l-en">Garage (cars and tyres) and Trash</span></h1>
+  <p class="lead"><span class="l-ja">Garage に車種とタイヤを登録しておくと、走行の情報で選ぶだけで書けます。消した走行は Trash に 30 日残り、戻せます。</span><span class="l-en">Register your cars and tyres in the Garage and you can just pick them in the run details. Deleted runs stay in the Trash for 30 days and can be restored.</span></p>
+
+  <div class="note dev d-browser"><span class="l-ja">この画面は、ブラウザ版にはありません (保管場所を使えないため)。デスクトップ版か、iPhone・Android のアプリで使えます。</span><span class="l-en">This screen is not in the browser version (it cannot use a storage folder). Use the desktop app or the iPhone / Android app.</span></div>
+
+  <h2 class="dev d-iphone d-android d-desktop"><span class="l-ja">Garage</span><span class="l-en">Garage</span></h2>
+
+  <ol class="steps dev d-iphone d-android d-desktop">
+    <li class="">
+      <span class="dev d-iphone d-android"><span class="l-ja">Apps → <span class="ui">Garage</span> を開き、<span class="ui">車種を足す</span> に車種 (例: ロードスター NB) を書いて <span class="ui">足す</span> を押します。車種の下の <span class="ui">タイヤを足す</span> で、タイヤの銘柄とサイズを足します。</span><span class="l-en">Open Apps → <span class="ui">Garage</span>, type a car (e.g. Roadster NB) in <span class="ui">Add a car</span> and tap <span class="ui">Add</span>. Under the car, <span class="ui">Add tyre</span> adds a tyre brand and size.</span></span> <span class="dev d-desktop"><span class="l-ja">左の下の <span class="ui">Garage</span> を開き、<span class="ui">車種を足す</span> に車種 (例: ロードスター NB) を書いて <span class="ui">足す</span> を押します。車種の下の <span class="ui">タイヤを足す</span> で、タイヤの銘柄とサイズを足します。</span><span class="l-en">Open <span class="ui">Garage</span> at the bottom left, type a car (e.g. Roadster NB) in <span class="ui">Add a car</span> and press <span class="ui">Add</span>. Under the car, <span class="ui">Add tyre</span> adds a tyre brand and size.</span></span>
+      <figure class="phone dev d-iphone"><img class="l-ja" src="img/c4/phone-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/c4/phone-en-1.webp" alt="" loading="lazy"></figure>
+      <figure class="phone dev d-android"><img class="l-ja" src="img/c4/android-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/c4/android-en-1.webp" alt="" loading="lazy"></figure>
+      <figure class="dev d-desktop"><img class="l-ja" src="img/c4/desktop-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/c4/desktop-en-1.webp" alt="" loading="lazy"></figure>
+    </li>
+    <li class="">
+      <span class="l-ja"><span class="ui">走行にあるが未登録</span> には、今までの走行に書いた車種とタイヤが並びます。押すと登録します。</span><span class="l-en"><span class="ui">In runs but not registered</span> lists cars and tyres written in your runs; tap one to register it.</span>
+    </li>
+    <li class="">
+      <span class="l-ja">名前やサイズを替えたときは、走行の文字も書き換えるかを聞きます。消しても、走行に書いた文字は残ります。登録は保管場所の garage.json に入るので、同じ保管場所を使うほかの端末でも使えます。</span><span class="l-en">When you rename a car or change a size, you are asked whether to update the runs too. Removing an entry leaves the text in your runs. The garage is stored as garage.json in the storage folder, so other devices that use the same folder share it.</span>
+    </li>
+  </ol>
+
+  <h2 class="dev d-iphone d-android d-desktop"><span class="l-ja">Trash</span><span class="l-en">Trash</span></h2>
+
+  <ol class="steps dev d-iphone d-android d-desktop">
+    <li class="">
+      <span class="dev d-iphone d-android"><span class="l-ja">Apps → <span class="ui">Trash</span> を開くと、消した走行が新しい順に並びます。周の数・ベスト・ファイルの数と大きさ・消えるまでの日数が出ます。</span><span class="l-en">Open Apps → <span class="ui">Trash</span> to see deleted runs, newest first, with laps, best lap, number and size of files, and days left.</span></span> <span class="dev d-desktop"><span class="l-ja">左の下の <span class="ui">Trash</span> を開くと、消した走行が新しい順に並びます。周の数・ベスト・ファイルの数と大きさ・消えるまでの日数が出ます。</span><span class="l-en">Open <span class="ui">Trash</span> at the bottom left to see deleted runs, newest first, with laps, best lap, number and size of files, and days left.</span></span>
+      <figure class="phone dev d-iphone"><img class="l-ja" src="img/c4/phone-ja-2.webp" alt="" loading="lazy"><img class="l-en" src="img/c4/phone-en-2.webp" alt="" loading="lazy"></figure>
+      <figure class="phone dev d-android"><img class="l-ja" src="img/c4/android-ja-2.webp" alt="" loading="lazy"><img class="l-en" src="img/c4/android-en-2.webp" alt="" loading="lazy"></figure>
+      <figure class="dev d-desktop"><img class="l-ja" src="img/c4/desktop-ja-2.webp" alt="" loading="lazy"><img class="l-en" src="img/c4/desktop-en-2.webp" alt="" loading="lazy"></figure>
+    </li>
+    <li class="">
+      <span class="l-ja"><span class="ui">戻す</span> で元の場所へ戻します (名前・メモ・動画の同期も戻ります)。<span class="ui">完全に消す</span>・<span class="ui">すべて完全に消す</span> ですぐに消します。消してから 30 日たった物は、自動で消えます。</span><span class="l-en"><span class="ui">Restore</span> puts a run back where it was (with its name, notes and video sync). <span class="ui">Delete</span> and <span class="ui">Delete all permanently</span> remove them at once. Runs deleted more than 30 days ago are removed automatically.</span>
+    </li>
+    <li class="dev d-desktop">
+      <span class="l-ja">デスクトップ版の <span class="ui">完全に消す</span> は、Mac・Windows のゴミ箱へ移します。</span><span class="l-en">In the desktop app, <span class="ui">Delete</span> moves the files to the Mac / Windows trash.</span>
+    </li>
+  </ol>
+
+  <div class="note dev d-iphone d-android d-desktop"><span class="l-ja">ゴミ箱を使えない保管場所 (共有のフォルダなど) では、<span class="ui">この走行を消す…</span> で消したファイルはすぐに消え、戻せません。そのときは、消す前の窓にそう出ます。</span><span class="l-en">On storage that cannot use the Trash (some shared folders, for example), <span class="ui">Delete this run…</span> removes the files at once and they cannot be restored. The confirmation window says so.</span></div>
+
+  <div class="pager">
+    <a class="dev d-iphone d-android d-desktop d-browser" href="c3-ranking.html" data-keep>← <span class="l-ja">ランキング (コースのベスト)</span><span class="l-en">Ranking (your best laps)</span></a>
+    <a class="dev d-iphone d-android d-desktop d-browser" href="d1-analysis.html" data-keep><span class="l-ja">解析の画面の見方 (Analysis)</span><span class="l-en">Reading the Analysis screen</span> →</a>
+  </div>
+</main>
+</body>
+</html>

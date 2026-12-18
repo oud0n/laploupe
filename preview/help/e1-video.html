@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-ja="動画を見る — LapLoupe の使い方" data-en="Watching videos — LapLoupe guide">動画を見る — LapLoupe の使い方</title>
+<title data-ja="動画を見る (Video) — LapLoupe の使い方" data-en="Watching videos (Video) — LapLoupe guide">動画を見る (Video) — LapLoupe の使い方</title>
 <meta name="description" content="車載動画を、速度・G・ラップタイムなどのメーターと一緒に見ます。動画は走行のログと同じ時刻で動きます。">
 <link rel="canonical" href="https://oud0n.github.io/laploupe/help/e1-video.html">
 <link rel="stylesheet" href="help.css">
@@ -19,36 +19,36 @@
     <div class="switch" role="group" aria-label="language"><button data-set-lang="ja">日本語</button><button data-set-lang="en">English</button></div>
   </header>
 
-  <h1><span class="l-ja">動画を見る</span><span class="l-en">Watching videos</span></h1>
+  <h1><span class="l-ja">動画を見る (Video)</span><span class="l-en">Watching videos (Video)</span></h1>
   <p class="lead"><span class="l-ja">車載動画を、速度・G・ラップタイムなどのメーターと一緒に見ます。動画は走行のログと同じ時刻で動きます。</span><span class="l-en">Watch onboard video with gauges for speed, G, lap time and more. The video runs in step with the log.</span></p>
 
-  <ol class="steps ">
-    <li class="dev d-iphone d-android d-desktop">
-      <span class="l-ja"><span class="ui">走行</span> で走行を押し、<span class="ui">動画を見る</span> を押します。いちばん速い周から始まります。</span><span class="l-en">Open a run in <span class="ui">Runs</span> and press <span class="ui">Watch video</span>. It starts from the fastest lap.</span>
-      <figure class="phone dev d-iphone d-android"><img class="l-ja" src="img/e1/phone-ja-2.webp" alt="" loading="lazy"><img class="l-en" src="img/e1/phone-en-2.webp" alt="" loading="lazy"></figure>
+  <div class="note dev d-browser"><span class="l-ja">この画面は、ブラウザ版にはありません (保管場所を使えないため)。デスクトップ版か、iPhone・Android のアプリで使えます。</span><span class="l-en">This screen is not in the browser version (it cannot use a storage folder). Use the desktop app or the iPhone / Android app.</span></div>
+
+  <ol class="steps dev d-iphone d-android d-desktop">
+    <li class="">
+      <span class="l-ja">Library で走行を押し、<span class="ui">動画を見る</span> を押します。いちばん速い周から始まります。Video の画面を開いても、今の走行の動画が出ます。</span><span class="l-en">Open a run in the Library and tap <span class="ui">Watch video</span>. It starts from the fastest lap. Opening the Video screen also shows the current run's video.</span>
+      <figure class="phone dev d-iphone"><img class="l-ja" src="img/e1/phone-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/e1/phone-en-1.webp" alt="" loading="lazy"></figure>
+      <figure class="phone dev d-android"><img class="l-ja" src="img/e1/android-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/e1/android-en-1.webp" alt="" loading="lazy"></figure>
       <figure class="dev d-desktop"><img class="l-ja" src="img/e1/desktop-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/e1/desktop-en-1.webp" alt="" loading="lazy"></figure>
     </li>
-    <li class="dev d-browser">
-      <span class="l-ja">ログと動画のファイルを <span class="ui">ファイルを開く</span> で一緒に開きます。GoPro の動画は、撮影の時刻と動画の GPS で自動で合います。</span><span class="l-en">Open the log and the video together with <span class="ui">Open file</span>. GoPro videos sync automatically from their timestamp and GPS.</span>
-      
+    <li class="">
+      <span class="dev d-iphone d-android"><span class="l-ja">解析の画面でも、下の欄の <span class="ui">動画</span> で見られます。</span><span class="l-en">In Analysis, the <span class="ui">Video</span> tab in the lower panel shows it too.</span></span> <span class="dev d-desktop"><span class="l-ja">解析の画面でも、左下の <span class="ui">車載動画 (GoPro/MP4)</span> で見られます。</span><span class="l-en">In Analysis, the onboard video panel at the bottom left shows it too.</span></span>
     </li>
     <li class="">
-      <span class="dev d-iphone d-android"><span class="l-ja">解析の画面でも、下の欄の <span class="ui">動画</span> で見られます。</span><span class="l-en">In Analysis, the <span class="ui">Video</span> tab in the bottom panel shows it too.</span></span> <span class="dev d-desktop d-browser"><span class="l-ja">解析の画面でも、左下の <span class="ui">車載動画</span> で見られます。</span><span class="l-en">In Analysis, the onboard video panel at the bottom left shows it too.</span></span>
-      <figure class="phone dev d-iphone d-android"><img class="l-ja" src="img/e1/phone-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/e1/phone-en-1.webp" alt="" loading="lazy"></figure>
+      <span class="l-ja">上の歯車を押すと、<span class="ui">見る</span>・<span class="ui">比べる</span> (→ E3)・<span class="ui">合わせる</span> (→ E2) の切り替え、<span class="ui">メーター: 自動</span>、メーターを隠す目のボタン、<span class="ui">動画追加</span> が出ます。<span class="ui">書き出す</span> (→ E4) は、デスクトップ版と、スマホ・タブレットの広い配置で使えます。</span><span class="l-en">The gear at the top opens <span class="ui">Watch</span>, <span class="ui">Compare</span> (→ E3), <span class="ui">Sync</span> (→ E2), <span class="ui">Meters: auto</span>, the eye button to hide the meters, and <span class="ui">Add video</span>. <span class="ui">Export</span> (→ E4) is available on desktop and in the wide layout on phones and tablets.</span>
+      <figure class="phone dev d-iphone"><img class="l-ja" src="img/e1/phone-ja-2.webp" alt="" loading="lazy"><img class="l-en" src="img/e1/phone-en-2.webp" alt="" loading="lazy"></figure>
     </li>
     <li class="">
-      <span class="dev d-iphone d-android"><span class="l-ja">メーターの並びは、動画の上の選び (自動・標準・データ多め・グラフ・最小、自分の並び) で替えます。目のマークでメーターを隠します。</span><span class="l-en">Change the meter layout with the selector above the video (auto, standard, more data, graph, minimal, or your own). The eye icon hides the meters.</span></span> <span class="dev d-desktop d-browser"><span class="l-ja">メーターの並びは <span class="ui">メーターの配置</span> (→ F1) か、書き出しの画面で選びます。目のマークでメーターを隠します。</span><span class="l-en">Choose the meter layout in <span class="ui">Meter layout</span> (→ F1) or in the export window. The eye icon hides the meters.</span></span>
-      
+      <span class="l-ja">下の <span class="ui">L10</span> (周) / <span class="ui">全体</span> で、周の中だけを動かすか、動画全体を動かすかを切り替えます。右の 2 つのボタンで、音を消す・画面いっぱいにできます。</span><span class="l-en">Use <span class="ui">L10</span> (the lap) / <span class="ui">All</span> at the bottom to move within the lap or across the whole video. The two buttons on the right mute the sound and go full screen.</span>
     </li>
-    <li class="">
-      <span class="l-ja">下の <span class="ui">L1</span> / <span class="ui">全体</span> で、周の中だけを動かすか、動画全体を動かすかを切り替えます。</span><span class="l-en">Use <span class="ui">L1</span> / <span class="ui">All</span> at the bottom to move within the lap or across the whole video.</span>
-      
+    <li class="dev d-desktop">
+      <span class="l-ja">メーターの並びを作る・直すのは、歯車の窓の <span class="ui">メーターの配置</span> です (→ F1)。</span><span class="l-en">To create or edit meter layouts, use <span class="ui">Meter layout</span> in the gear window (→ F1).</span>
     </li>
   </ol>
 
   <div class="pager">
-    <a href="d3-details.html" data-keep>← <span class="l-ja">コーナー・ブレーキング・GG・値の帯</span><span class="l-en">Corners, braking, GG and value strips</span></a>
-    <a href="e2-sync.html" data-keep><span class="l-ja">GoPro・車載動画と GPS ログを同期する</span><span class="l-en">Sync onboard video with GPS logs</span> →</a>
+    <a class="dev d-iphone d-android d-desktop d-browser" href="d3-details.html" data-keep>← <span class="l-ja">コーナー・ブレーキング・GG・値の帯</span><span class="l-en">Corners, braking, GG and value strips</span></a>
+    <a class="dev d-iphone d-android d-desktop d-browser" href="e2-sync.html" data-keep><span class="l-ja">動画とログを合わせる</span><span class="l-en">Syncing video and log</span> →</a>
   </div>
 </main>
 </body>

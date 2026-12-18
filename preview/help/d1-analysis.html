@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-ja="解析の画面の見方 — LapLoupe の使い方" data-en="Reading the analysis screen — LapLoupe guide">解析の画面の見方 — LapLoupe の使い方</title>
+<title data-ja="解析の画面の見方 (Analysis) — LapLoupe の使い方" data-en="Reading the Analysis screen — LapLoupe guide">解析の画面の見方 (Analysis) — LapLoupe の使い方</title>
 <meta name="description" content="速度のグラフとコースマップで、周のどこで速く・遅く走ったかを見ます。グラフ・地図・動画は同じ位置で動きます。">
 <link rel="canonical" href="https://oud0n.github.io/laploupe/help/d1-analysis.html">
 <link rel="stylesheet" href="help.css">
@@ -19,38 +19,40 @@
     <div class="switch" role="group" aria-label="language"><button data-set-lang="ja">日本語</button><button data-set-lang="en">English</button></div>
   </header>
 
-  <h1><span class="l-ja">解析の画面の見方</span><span class="l-en">Reading the analysis screen</span></h1>
+  <h1><span class="l-ja">解析の画面の見方 (Analysis)</span><span class="l-en">Reading the Analysis screen</span></h1>
   <p class="lead"><span class="l-ja">速度のグラフとコースマップで、周のどこで速く・遅く走ったかを見ます。グラフ・地図・動画は同じ位置で動きます。</span><span class="l-en">The speed graph and course map show where on the lap you were fast or slow. The graph, map and video all move together.</span></p>
 
   <ol class="steps ">
     <li class="">
-      <span class="l-ja">上は速度のグラフです (横は距離か時間)。黄色の点線はセクター、縦の赤い線は今の位置です。グラフを押すと、その位置へ動きます。</span><span class="l-en">The top graph is speed (by distance or time). Yellow dashed lines are sectors; the vertical red line is the current position. Click the graph to jump there.</span>
-      <figure class="phone dev d-iphone d-android"><img class="l-ja" src="img/d1/phone-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/d1/phone-en-1.webp" alt="" loading="lazy"></figure>
-      <figure class="dev d-desktop d-browser"><img class="l-ja" src="img/d1/desktop-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/d1/desktop-en-1.webp" alt="" loading="lazy"></figure>
+      <span class="l-ja">上は速度のグラフです (横は <span class="ui">距離</span> か <span class="ui">時間</span>)。黄色の点線はセクター、縦の赤い線は今の位置です。グラフをなぞると、その位置へ動きます。2 本の指でつまむ (パソコンはホイール) と拡大し、丸い矢印で全体に戻します。</span><span class="l-en">The top graph is speed (by <span class="ui">Dist</span> or <span class="ui">Time</span>). Yellow dashed lines are sectors; the vertical red line is the current position. Drag along the graph to move there. Pinch (or use the mouse wheel on a computer) to zoom; the round arrow resets.</span>
+      <figure class="phone dev d-iphone"><img class="l-ja" src="img/d1/phone-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/d1/phone-en-1.webp" alt="" loading="lazy"></figure>
+      <figure class="phone dev d-android"><img class="l-ja" src="img/d1/android-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/d1/android-en-1.webp" alt="" loading="lazy"></figure>
+      <figure class="dev d-desktop"><img class="l-ja" src="img/d1/desktop-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/d1/desktop-en-1.webp" alt="" loading="lazy"></figure>
     </li>
     <li class="">
-      <span class="dev d-iphone d-android"><span class="l-ja">下の欄の <span class="ui">コース</span> がコースマップです。車の位置・走った線 (色分け: 車両色・車速・加減速・ライン)・コーナーの番号が出ます。</span><span class="l-en">The <span class="ui">Map</span> tab below is the course map: car position, your line (coloured by car, speed, acceleration or line delta) and corner numbers.</span></span> <span class="dev d-desktop d-browser"><span class="l-ja">右上がコースマップです。車の位置・走った線 (色分け: 車両色・車速・加減速・ライン)・コーナーの番号が出ます。</span><span class="l-en">The course map is at the top right: car position, your line (coloured by car, speed, acceleration or line delta) and corner numbers.</span></span>
-      
+      <span class="dev d-iphone d-android"><span class="l-ja">下の欄の <span class="ui">コース</span> がコースマップです。車の位置・走った線 (色分け: <span class="ui">車速</span>・<span class="ui">加減速</span>・<span class="ui">ライン</span>)・コーナーの番号が出ます。<span class="ui">追従</span> で車を真ん中に置き続けます。</span><span class="l-en">The <span class="ui">Map</span> tab in the lower panel is the course map: car position, your line (coloured by <span class="ui">Speed</span>, <span class="ui">Accel</span> or <span class="ui">Line</span>) and corner numbers. <span class="ui">Follow</span> keeps the car centred.</span></span> <span class="dev d-desktop d-browser"><span class="l-ja">右上の <span class="ui">全コースウインドウ</span> がコースマップです。車の位置・走った線 (色分け: <span class="ui">車速ヒート</span>・<span class="ui">加減速</span>・<span class="ui">ライン</span>)・コーナーの番号が出ます。<span class="ui">追従</span> で車を真ん中に置き続けます。</span><span class="l-en">The course map is at the top right: car position, your line (coloured by speed heat, acceleration or line) and corner numbers. <span class="ui">Follow</span> keeps the car centred.</span></span>
     </li>
     <li class="">
-      <span class="l-ja">いちばん下の段で、再生・5 秒戻す/進める・再生の速さを変えます。</span><span class="l-en">Use the bottom bar to play, skip 5 s back or forward, and change the speed.</span>
-      
+      <span class="l-ja">いちばん下の段で、再生・5 秒戻す/進める・再生の速さを変えます。その右の札 (例: <span class="ui">L10 1:24.285</span>) が見ている周です。</span><span class="l-en">Use the bottom bar to play, skip 5 s back or forward, and change the speed. The label to its right (e.g. <span class="ui">L10 1:24.285</span>) is the lap you are viewing.</span>
     </li>
     <li class="">
-      <span class="dev d-iphone d-android"><span class="l-ja">下の欄は、<span class="ui">GG</span> (縦と横の G の散らばり)・<span class="ui">コーナー</span>・<span class="ui">ブレーキ</span>・<span class="ui">X/Y</span> に切り替えられます (→ D3)。</span><span class="l-en">The bottom panel switches to <span class="ui">GG</span> (spread of longitudinal and lateral G), <span class="ui">Corners</span>, <span class="ui">Braking</span> and <span class="ui">X/Y</span> (→ D3).</span></span> <span class="dev d-desktop d-browser"><span class="l-ja">右下は、フリクションサークル (GG)・コーナー解析・ブレーキング・X/Y グラフに切り替えられます (→ D3)。</span><span class="l-en">The bottom-right panel switches between friction circle (GG), corners, braking and X/Y graph (→ D3).</span></span>
-      <figure class="phone dev d-iphone d-android"><img class="l-ja" src="img/d1/phone-ja-2.webp" alt="" loading="lazy"><img class="l-en" src="img/d1/phone-en-2.webp" alt="" loading="lazy"></figure>
+      <span class="dev d-iphone d-android"><span class="l-ja">下の欄は、<span class="ui">コース</span>・<span class="ui">動画</span>・<span class="ui">GG</span> (縦と横の G の散らばり)・<span class="ui">コーナー</span>・<span class="ui">ブレーキ</span> に切り替えられます (→ D3)。<span class="ui">動画</span> は、動画のある走行だけ出ます (→ E1)。</span><span class="l-en">The lower panel switches between <span class="ui">Map</span>, <span class="ui">Video</span>, <span class="ui">GG</span> (spread of longitudinal and lateral G), <span class="ui">Corners</span> and <span class="ui">Braking</span> (→ D3). <span class="ui">Video</span> appears only for runs with video (→ E1).</span></span> <span class="dev d-desktop d-browser"><span class="l-ja">右下は、<span class="ui">フリクションサークル (GG)</span>・<span class="ui">コーナー解析</span>・<span class="ui">ブレーキング</span> に切り替えられます (→ D3)。デスクトップ版の左下は車載動画です (→ E1)。</span><span class="l-en">The bottom-right panel switches between the friction circle (GG), corner analysis and braking (→ D3). In the desktop app, onboard video appears at the bottom left (→ E1).</span></span>
+      <figure class="phone dev d-iphone"><img class="l-ja" src="img/d1/phone-ja-2.webp" alt="" loading="lazy"><img class="l-en" src="img/d1/phone-en-2.webp" alt="" loading="lazy"></figure>
+      <figure class="phone dev d-android"><img class="l-ja" src="img/d1/android-ja-2.webp" alt="" loading="lazy"><img class="l-en" src="img/d1/android-en-2.webp" alt="" loading="lazy"></figure>
     </li>
     <li class="">
-      <span class="l-ja">見る周を替えるときは、上の <span class="ui">走行とコース</span> で Car 1 の周を選びます。</span><span class="l-en">To change the lap, pick Car 1's lap in <span class="ui">Runs &amp; course</span> at the top.</span>
-      
+      <span class="l-ja">見る周を替えるときは、いちばん下の段の周の札を押し、Car 1 の周を選びます。</span><span class="l-en">To change the lap, tap the lap label in the bottom bar and pick Car 1's lap.</span>
+    </li>
+    <li class="dev d-iphone d-android d-desktop">
+      <span class="l-ja">iPad・タブレット・パソコンのように広い画面では、左にグラフと動画、右にコースマップと GG・コーナー・ブレーキングの窓が並びます。仕切りを引くと大きさを変えられます。</span><span class="l-en">On wide screens (iPad, tablets, computers) the graph and video are on the left and the map and GG / corners / braking panels on the right. Drag the dividers to resize them.</span>
     </li>
   </ol>
 
-  <div class="note dev d-browser"><span class="l-ja">ブラウザ版では、ログのファイルを <span class="ui">ファイルを開く</span> で開くと、この画面になります。</span><span class="l-en">In the browser version, open a log with <span class="ui">Open file</span> to get this screen.</span></div>
+  <div class="note dev d-browser"><span class="l-ja">ブラウザ版では、ログのファイルを <span class="ui">ファイルを選ぶ</span> で開くか、画面に引いて落とすと、この画面になります (車載動画の欄はありません)。</span><span class="l-en">In the browser version, open a log with <span class="ui">Choose files</span> or drop it on the window to get this screen (there is no onboard video panel).</span></div>
 
   <div class="pager">
-    <a href="c2-organize.html" data-keep>← <span class="l-ja">走行を整理する (名前・車種・タイヤ・天候)</span><span class="l-en">Organise your runs (names, car, tyres, weather)</span></a>
-    <a href="d2-compare.html" data-keep><span class="l-ja">サーキットのラップタイム・走行ラインを比較する</span><span class="l-en">Compare lap times and racing lines</span> →</a>
+    <a class="dev d-iphone d-android d-desktop d-browser" href="c4-garage-trash.html" data-keep>← <span class="l-ja">Garage (車種とタイヤ) と Trash (ゴミ箱)</span><span class="l-en">Garage (cars and tyres) and Trash</span></a>
+    <a class="dev d-iphone d-android d-desktop d-browser" href="d2-compare.html" data-keep><span class="l-ja">ほかの周と比べる (Car 2〜4)</span><span class="l-en">Comparing laps (Car 2–4)</span> →</a>
   </div>
 </main>
 </body>

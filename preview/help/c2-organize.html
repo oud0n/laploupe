@@ -22,38 +22,35 @@
   <h1><span class="l-ja">走行を整理する (名前・車種・タイヤ・天候)</span><span class="l-en">Organise your runs (names, car, tyres, weather)</span></h1>
   <p class="lead"><span class="l-ja">走行に名前・メモ・車種・タイヤ・天候・気温を書いておくと、一覧に出て、それで絞り込めます。どれも書かなくてかまいません (書いた人だけ使えます)。</span><span class="l-en">Give runs a name, notes, car, tyres, weather and temperatures; they show in the list and you can filter by them. All of it is optional.</span></p>
 
-  <figure class="video"><video data-src="video/V7_organize.mp4" controls playsinline muted preload="metadata"></video></figure>
-
-  <div class="note dev d-browser"><span class="l-ja"><b>ブラウザ版には「走行」の画面がありません。</b>保管場所 (走行のファイルを置くフォルダ) を使えないためです。ログのファイルは <span class="ui">ファイルを開く</span> で開いてください。</span><span class="l-en"><b>The browser version has no Runs screen,</b> because it cannot use a storage folder. Open log files with <span class="ui">Open file</span>.</span></div>
+  <div class="note dev d-browser"><span class="l-ja"><b>ブラウザ版には Library の画面がありません。</b>保管場所 (走行のファイルを置くフォルダ) を使えないためです。ログのファイルは、解析の画面の <span class="ui">ファイルを選ぶ</span> で開いてください。</span><span class="l-en"><b>The browser version has no Library screen,</b> because it cannot use a storage folder. Open log files with <span class="ui">Choose files</span> on the Analysis screen.</span></div>
 
   <ol class="steps dev d-iphone d-android d-desktop">
     <li class="">
-      <span class="l-ja">走行を押して詳細を開き、名前・車種・タイヤを書き、天候 (ドライ・ダンプ・ウェット・ヘビーウェット) を選び、気温・路面温度を書きます。欄を離れると保存します。</span><span class="l-en">Open a run and fill in the name, car and tyres, choose the weather (dry, damp, wet, heavy wet) and enter air and track temperatures. Each field saves when you leave it.</span>
-      <figure class="phone dev d-iphone d-android"><img class="l-ja" src="img/c2/phone-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/c2/phone-en-1.webp" alt="" loading="lazy"></figure>
+      <span class="l-ja">走行を押して詳細を開き、右上の鉛筆 (<span class="ui">編集</span>) を押します。<span class="ui">走行の情報</span> で名前・車種・タイヤを書き、天候 (ドライ・ダンプ・ウェット・ヘビーウェット) を選び、気温・路面の温度とメモを書いて、<span class="ui">完了</span> を押します。</span><span class="l-en">Open a run and tap the pencil (<span class="ui">Edit</span>) at the top right. In <span class="ui">Run details</span>, fill in the name, car and tyres, choose the weather (dry, damp, wet, heavy wet), enter air and track temperatures and notes, and tap <span class="ui">Done</span>.</span>
+      <figure class="phone dev d-iphone"><img class="l-ja" src="img/c2/phone-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/c2/phone-en-1.webp" alt="" loading="lazy"></figure>
+      <figure class="phone dev d-android"><img class="l-ja" src="img/c2/android-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/c2/android-en-1.webp" alt="" loading="lazy"></figure>
       <figure class="dev d-desktop"><img class="l-ja" src="img/c2/desktop-ja-1.webp" alt="" loading="lazy"><img class="l-en" src="img/c2/desktop-en-1.webp" alt="" loading="lazy"></figure>
     </li>
     <li class="">
-      <span class="l-ja">書いた値は一覧に出ます。一覧の上のドロップダウンで、コース・車種・タイヤ・天候を絞れます (書いた走行がある項目だけ出ます)。</span><span class="l-en">Entered values show in the list. Use the drop-downs above it to filter by course, car, tyres and weather (each appears only once some run has a value).</span>
-      <figure class="phone dev d-iphone d-android"><img class="l-ja" src="img/c2/phone-ja-3.webp" alt="" loading="lazy"><img class="l-en" src="img/c2/phone-en-3.webp" alt="" loading="lazy"></figure>
+      <span class="dev d-iphone d-android"><span class="l-ja">車種・タイヤは、Garage に登録した物から選びます (→ C4)。</span><span class="l-en">Choose the car and tyres from those registered in the Garage (→ C4).</span></span> <span class="dev d-desktop"><span class="l-ja">車種・タイヤは、書くと Garage に登録した物や今までの走行の値が候補に出ます (→ C4)。</span><span class="l-en">For car and tyres, entries from the Garage and earlier runs are suggested as you type (→ C4).</span></span>
+    </li>
+    <li class="">
+      <span class="l-ja">書いた値は一覧に出ます。コースは一覧の上の <span class="ui">コース: すべて</span> で、車種・タイヤ・天候は右上の <span class="ui">絞り込み</span> のボタンで絞れます (<span class="ui">すべて解除</span> で戻します)。</span><span class="l-en">Entered values show in the list. Filter by course with <span class="ui">Course: all</span> above the list, and by car, tyres and weather with the <span class="ui">Filter</span> button at the top right (<span class="ui">Clear all</span> resets it).</span>
+      <figure class="phone dev d-iphone"><img class="l-ja" src="img/c2/phone-ja-2.webp" alt="" loading="lazy"><img class="l-en" src="img/c2/phone-en-2.webp" alt="" loading="lazy"></figure>
+      <figure class="phone dev d-android"><img class="l-ja" src="img/c2/android-ja-2.webp" alt="" loading="lazy"><img class="l-en" src="img/c2/android-en-2.webp" alt="" loading="lazy"></figure>
       <figure class="dev d-desktop"><img class="l-ja" src="img/c2/desktop-ja-2.webp" alt="" loading="lazy"><img class="l-en" src="img/c2/desktop-en-2.webp" alt="" loading="lazy"></figure>
     </li>
     <li class="">
-      <span class="l-ja"><span class="ui">ラップタイム</span> にも同じ絞り込みがあり、ベスト・順位は絞った中で数えます (例: ウェットのベスト)。</span><span class="l-en"><span class="ui">Lap records</span> has the same filters, and bests and rankings count only the filtered runs (e.g. your best in the wet).</span>
-      
+      <span class="l-ja">速い人のログなど自分のではない走行は、<span class="ui">走行の情報</span> の <span class="ui">参考ラップ (自分の走行ではない。ベスト・順位に数えない)</span> に印を付けると <span class="ui">参考ラップ</span> の側に分かれ、自分のベスト・順位に数えなくなります。誰の走行か・車も書けます。</span><span class="l-en">For runs that are not yours (a faster driver's log, say), tick <span class="ui">Reference lap (not my run; not counted in bests or rankings)</span> in <span class="ui">Run details</span>. They move to the <span class="ui">Reference laps</span> side and are left out of your bests and rankings. You can note whose run it is and the car.</span>
     </li>
     <li class="">
-      <span class="l-ja">速い人のログなど自分のではない走行は、<span class="ui">参考ラップ</span> に印を付けると「参考ラップ」の側に分かれ、自分のベスト・順位に数えなくなります。</span><span class="l-en">Tick <span class="ui">Reference lap</span> for runs that are not yours (a faster driver's log, say); they move to the reference side and are left out of your bests and rankings.</span>
-      
-    </li>
-    <li class="">
-      <span class="l-ja">いらない走行は、詳細のいちばん下の <span class="ui">この走行を消す…</span> で消します。消すファイルの一覧を確かめてから消します (同じ日のほかの走行や、付けていない動画は残します)。</span><span class="l-en">Delete a run with <span class="ui">Delete this run…</span> at the bottom of its details. You confirm the list of files first; other runs from the same day and unattached videos are kept.</span>
-      
+      <span class="l-ja">いらない走行は、詳細のいちばん下の <span class="ui">この走行を消す…</span> で消します。消すファイルと残すファイル (同じフォルダのほかの走行や、付けていない動画) の一覧を確かめてから消します。消した走行は Trash に 30 日残ります (→ C4)。</span><span class="l-en">Delete a run with <span class="ui">Delete this run…</span> at the bottom of its details. You first see which files are deleted and which are kept (other runs in the same folder, unattached videos). Deleted runs stay in the Trash for 30 days (→ C4).</span>
     </li>
   </ol>
 
   <div class="pager">
-    <a href="c1-runs.html" data-keep>← <span class="l-ja">走行を見返す</span><span class="l-en">Look back at your runs</span></a>
-    <a href="d1-analysis.html" data-keep><span class="l-ja">解析の画面の見方</span><span class="l-en">Reading the analysis screen</span> →</a>
+    <a class="dev d-iphone d-android d-desktop d-browser" href="c1-runs.html" data-keep>← <span class="l-ja">走行を見返す (Library)</span><span class="l-en">Looking back at your runs (Library)</span></a>
+    <a class="dev d-iphone d-android d-desktop d-browser" href="c3-ranking.html" data-keep><span class="l-ja">ランキング (コースのベスト)</span><span class="l-en">Ranking (your best laps)</span> →</a>
   </div>
 </main>
 </body>
