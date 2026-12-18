@@ -3,43 +3,61 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>LapLoupe — デジスパイス対応の走行ログ解析・車載動画メーター（Mac・iPhone）</title>
-    <meta name="description" content="LapLoupe（ラップルーペ）は、デジスパイスなどの GPS ロガーの走行ログを、Mac・Windows・ブラウザ・スマートフォンで解析するアプリです。ラップ・セクタータイム、走行ライン、車速・G の比較、GoPro 車載動画との同期。インストール不要で、ログはこの端末の中だけで読み込みます。" />
+    <title>LapLoupe ブラウザ版｜デジスパイス対応 GPS走行ログ解析・ラップ比較</title>
+    <meta name="description" content="デジスパイス、RaceChronoなどのGPS走行ログをブラウザで解析。走行ライン・速度・G・ラップタイムの比較、ログ形式の変換に対応。Mac・Windows・iPhone・iPad・Androidのアプリ版も配布しています。" />
     <!-- 検索と共有のため。試験版 (/preview/) は preview-shim が noindex を足すので、正しい置き場所を canonical で示す -->
     <link rel="canonical" href="https://oud0n.github.io/laploupe/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="LapLoupe" />
     <meta property="og:url" content="https://oud0n.github.io/laploupe/" />
-    <meta property="og:title" content="LapLoupe — デジスパイス対応の走行ログ解析（Mac・Windows・ブラウザ・iPhone）" />
-    <meta property="og:description" content="デジスパイスなどの GPS ロガーの走行ログで、ラップ・セクタータイム、走行ライン、車速・G を比べ、GoPro の車載動画と同期して見られる無料のアプリ（非公式）。" />
+    <meta property="og:title" content="LapLoupe ブラウザ版｜デジスパイス対応 GPS走行ログ解析・ラップ比較" />
+    <meta property="og:description" content="デジスパイスなどのGPSログをブラウザでラップ比較・走行解析。LapLoupe 2.0のアプリ版ではGPSラップタイマー、コース作成、車載動画との同期も利用できます。" />
     <meta property="og:image" content="https://oud0n.github.io/laploupe/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:locale" content="ja_JP" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:image:alt" content="LapLoupe の走行ログ解析画面" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="LapLoupe ブラウザ版｜デジスパイス対応 GPS走行ログ解析・ラップ比較" />
+    <meta name="twitter:description" content="デジスパイスなどのGPSログをブラウザでラップ比較・走行解析。LapLoupe 2.0のアプリ版ではGPSラップタイマー、コース作成、車載動画との同期も利用できます。" />
+    <meta name="twitter:image" content="https://oud0n.github.io/laploupe/og-image.jpg" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "LapLoupe",
-        "alternateName": ["ラップルーペ"],
-        "description": "デジスパイスなどの GPS ロガーの走行ログを解析する非公式のアプリ。ラップ・セクタータイム、走行ライン、車速・G の比較、GoPro 車載動画との同期。",
+        "@type": "WebApplication",
+        "name": "LapLoupe ブラウザ版",
+        "alternateName": [
+          "LapLoupe",
+          "ラップルーペ"
+        ],
+        "description": "デジスパイスなどのGPSロガーの走行ログを解析する非公式のブラウザアプリ。ラップ比較、走行ライン、速度・Gのグラフ、ログ変換。",
         "applicationCategory": "SportsApplication",
-        "operatingSystem": "macOS, Windows, iOS, Web",
+        "operatingSystem": "macOS, Windows",
+        "browserRequirements": "Google Chrome or Microsoft Edge",
         "url": "https://oud0n.github.io/laploupe/",
-        "downloadUrl": "https://oud0n.github.io/apps/laploupe/#downloads",
         "image": "https://oud0n.github.io/laploupe/og-image.jpg",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
-        "author": { "@type": "Person", "name": "oud0n", "url": "https://github.com/oud0n" },
-        "softwareVersion": "1.1.0",
-        "inLanguage": ["ja", "en"],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "JPY"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "oud0n",
+          "url": "https://github.com/oud0n"
+        },
+        "softwareVersion": "2.0.0",
+        "inLanguage": [
+          "ja",
+          "en"
+        ],
         "isAccessibleForFree": true,
         "featureList": [
-          "デジスパイスIV のログの吸い出しと設定 (USB、Mac・Windows)",
-          "ラップ・セクタータイムの一覧と、周・走行どうしの比較 (最大 4 台)",
-          "走行ライン・車速・G・フリクションサークル・コーナー解析・ブレーキング診断",
-          "GoPro などの車載動画との同期と、メーターを重ねた動画の書き出し",
-          "NMEA・GPX・VBO・CSV・KML などへの変換"
+          "ラップ・セクタータイムの一覧と走行比較",
+          "走行ライン・車速・G・コーナーごとの解析",
+          "GPX・NMEA・CSV・VBO・KMLなどのログ変換",
+          "Web Serial 対応ブラウザでのデジスパイスIVのUSB接続"
         ],
         "sameAs": [
           "https://github.com/oud0n/laploupe",
@@ -78,18 +96,18 @@
         「デジスパイス」は製品の名前なので、非公式であることをはっきり書く (公式と取り違える書き方・ロゴは使わない)
       -->
       <main style="max-width: 40rem; margin: 0 auto; padding: 2rem 1rem; line-height: 1.7">
-        <h1>LapLoupe — デジスパイス対応の走行ログ解析アプリ（非公式）</h1>
+        <h1>LapLoupe ブラウザ版 — デジスパイス対応の走行ログ解析アプリ（非公式）</h1>
         <p>
           LapLoupe（ラップルーペ）は、デジスパイスなどの GPS ロガーで記録したサーキット走行のログを、
-          Mac・Windows・ブラウザ・iPhone で解析する無料のアプリです。公式に Mac 版のないデジスパイスのログも、Mac で開けます。
+          ブラウザで解析できる無料のアプリです。Mac・Windows・iPhone・iPad・Android のアプリ版も配布しています。
         </p>
         <h2>できること</h2>
         <ul>
           <li>ラップタイム・セクタータイムの一覧と、周どうし・ほかの走行との比較（最大 4 台）</li>
           <li>走行ライン・車速・G（加減速・横 G）のグラフ、フリクションサークル、コーナーごとの解析</li>
-          <li>GoPro などの車載動画との同期。速度・G・タイム差・コース図などのメーターを選び、配置・色・大きさを変えて動画を書き出し（作成・編集と書き出しはパソコン）</li>
+          <li>アプリ版では GoPro などの車載動画との同期やメーター付き動画の書き出し、コース作成にも対応します。</li>
           <li>デジスパイスのログの吸い出しと設定（デスクトップ版・USB）、NMEA・GPX・CSV などへの変換</li>
-          <li>iPhone のアプリでは、デジスパイスと Bluetooth でつないでラップタイマーとして使えます</li>
+          <li>iPhone・Android のアプリは GPS ラップタイマーとしても使用できます。コース作成ではスタートとゴールを分けて設定できます。</li>
         </ul>
         <p>ログはこの端末の中だけで読み込み、どこにも送りません。</p>
         <h2>ダウンロード・説明</h2>
@@ -100,11 +118,12 @@
           <li><a href="track-analyzer-mac.html">Macの走行ログ解析・ラップ比較</a></li>
           <li><a href="help/">使い方（iPhone・Android・Mac・Windows・ブラウザごとの手順）</a></li>
           <li><a href="help/d2-compare.html">ラップタイム・走行ラインの比較</a></li>
+          <li><a href="help/i1-course.html">アプリ版のコース作成・スタートとゴールの設定</a></li>
           <li><a href="help/e2-sync.html">GoPro・車載動画と GPS ログの同期</a></li>
           <li><a href="help/e4-export.html">速度・Gメーター付き車載動画の書き出し（パソコン）</a></li>
           <li><a href="help/f1-layout.html">車載動画のメーター部品・配置・色をカスタマイズ</a></li>
-          <li><a href="https://oud0n.github.io/apps/laploupe/#downloads">デスクトップ版（Mac・Windows）のダウンロード</a></li>
-          <li><a href="https://github.com/oud0n/laploupe">GitHub（使い方・ソースコード）</a></li>
+          <li><a href="https://oud0n.github.io/apps/laploupe/#downloads">Mac・Windows・iPhone・iPad・Android 版のダウンロード</a></li>
+          <li><a href="https://github.com/oud0n/laploupe">GitHub（使い方・配布物）</a></li>
           <li><a href="https://zenn.dev/oud0n/articles/ace1347602c574">作った経緯とデジスパイスの通信の仕組み（Zenn）</a></li>
         </ul>
         <p>このアプリはデジスパイスの販売元とは関係のない、個人が作った非公式のものです。</p>
