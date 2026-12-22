@@ -2,13 +2,13 @@
 
 LapLoupe is an app for analyzing track driving recorded with GPS loggers such as DigSpice. Overlay a best lap with another lap to compare braking points and corner-exit speeds alongside onboard video.
 
-[Try it in your browser](https://oud0n.github.io/laploupe/) · [Download](#download) · [User guide](https://oud0n.github.io/laploupe/help/) · [日本語](README.md)
+[Try it in your browser](https://oud0n.github.io/laploupe/) · [Download](#download) · [User guide](https://oud0n.github.io/laploupe/help/?lang=en) · [日本語](README.md)
 
 ## Screenshots
 
 | Compare driving lines and speed by lap | Edit the gauges overlaid on onboard video |
 | --- | --- |
-| ![Lap comparison](public/help/img/d2/desktop-ja-2.webp) | ![Gauge layout editor](public/help/img/f1/desktop-ja-1.webp) |
+| ![Lap comparison](public/help/img/d2/desktop-en-2.webp) | ![Gauge layout editor](public/help/img/f1/desktop-en-1.webp) |
 
 ## Main features
 
@@ -37,7 +37,7 @@ The desktop app can import driving logs from DigSpice IV over USB. The iPhone an
 
 | Platform | Download |
 | --- | --- |
-| iPhone and iPad | [App Store](https://apps.apple.com/jp/app/id6826272937) |
+| iPhone and iPad | [App Store](https://apps.apple.com/app/id6826272937) |
 | Mac (Apple silicon) and Windows (x64) | [GitHub Releases](https://github.com/oud0n/laploupe/releases/latest) |
 | Android (beta) | [Download the APK from GitHub Releases](https://github.com/oud0n/laploupe/releases) |
 | Browser (Chrome, Edge) | [Run without installation](https://oud0n.github.io/laploupe/) |
@@ -46,9 +46,17 @@ The browser version supports log analysis, conversion, and logger configuration.
 
 ## User guide
 
-The [user guide](https://oud0n.github.io/laploupe/help/) describes how to use LapLoupe on each device, with screenshots.
+The [user guide](https://oud0n.github.io/laploupe/help/?lang=en) describes how to use LapLoupe on each device, with screenshots.
 
-[Compare laps](https://oud0n.github.io/laploupe/help/d2-compare.html) · [Synchronize video and logs](https://oud0n.github.io/laploupe/help/e2-sync.html) · [Export video with gauges](https://oud0n.github.io/laploupe/help/e4-export.html)
+[Compare laps](https://oud0n.github.io/laploupe/help/d2-compare.html?lang=en) · [Synchronize video and logs](https://oud0n.github.io/laploupe/help/e2-sync.html?lang=en) · [Export video with gauges](https://oud0n.github.io/laploupe/help/e4-export.html?lang=en)
+
+- [Use DigSpice on a Mac (Japanese)](https://oud0n.github.io/laploupe/digspice-mac.html)
+- [Overlay gauges on onboard video](https://oud0n.github.io/laploupe/dashware-mac.en.html)
+- [Analyze AiM and RaceStudio logs](https://oud0n.github.io/laploupe/racestudio-mac.en.html)
+- [Compare driving logs and laps](https://oud0n.github.io/laploupe/track-analyzer-mac.en.html)
+- [Time laps on iPhone](https://oud0n.github.io/laploupe/help/b1-timer.html?lang=en&device=iphone)
+- [Connect a GPS logger over Bluetooth](https://oud0n.github.io/laploupe/help/a3-devices.html?lang=en&device=iphone)
+- [Create a gymkhana course](https://oud0n.github.io/laploupe/help/i1-course.html?lang=en&device=iphone)
 
 ## Bugs and suggestions
 

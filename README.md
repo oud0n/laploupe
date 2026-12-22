@@ -2,7 +2,7 @@
 
 LapLoupeは、デジスパイスなどのGPSロガーで記録したサーキット走行を解析するアプリです。ベストラップと別の周を重ねて、ブレーキをかけた位置やコーナーを立ち上がる速度の違いを、車載動画と一緒に確認できます。
 
-[ブラウザで試す](https://oud0n.github.io/laploupe/) · [ダウンロード](#ダウンロード) · [使い方を見る](https://oud0n.github.io/laploupe/help/)
+[ブラウザで試す](https://oud0n.github.io/laploupe/) · [ダウンロード](#ダウンロード) · [使い方を見る](https://oud0n.github.io/laploupe/help/?lang=ja)
 
 ## 画面サンプル
 
@@ -46,9 +46,17 @@ PC版では、デジスパイスIVをUSBで接続して走行ログを取り込�
 
 ## 使い方
 
-[使い方ガイド](https://oud0n.github.io/laploupe/help/)では、端末ごとの操作を画面付きで紹介しています。
+[使い方ガイド](https://oud0n.github.io/laploupe/help/?lang=ja)では、端末ごとの操作を画面付きで紹介しています。
 
-[ラップを比較する](https://oud0n.github.io/laploupe/help/d2-compare.html) · [動画とログを同期する](https://oud0n.github.io/laploupe/help/e2-sync.html) · [メーター付き動画を書き出す](https://oud0n.github.io/laploupe/help/e4-export.html)
+[ラップを比較する](https://oud0n.github.io/laploupe/help/d2-compare.html?lang=ja) · [動画とログを同期する](https://oud0n.github.io/laploupe/help/e2-sync.html?lang=ja) · [メーター付き動画を書き出す](https://oud0n.github.io/laploupe/help/e4-export.html?lang=ja)
+
+- [デジスパイスをMacで使う](https://oud0n.github.io/laploupe/digspice-mac.html)
+- [車載動画にメーターを重ねる](https://oud0n.github.io/laploupe/dashware-mac.html)
+- [AiM・RaceStudioのログを解析する](https://oud0n.github.io/laploupe/racestudio-mac.html)
+- [走行ログとラップを比較する](https://oud0n.github.io/laploupe/track-analyzer-mac.html)
+- [iPhoneでラップタイムを測る](https://oud0n.github.io/laploupe/help/b1-timer.html?lang=ja&device=iphone)
+- [GPSロガーをBluetoothで接続する](https://oud0n.github.io/laploupe/help/a3-devices.html?lang=ja&device=iphone)
+- [ジムカーナ用のコースを作る](https://oud0n.github.io/laploupe/help/i1-course.html?lang=ja&device=iphone)
 
 ## 不具合・要望
 
